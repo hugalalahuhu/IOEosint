@@ -19,7 +19,11 @@ def findnos(ara):
     i=0
     while 1:
         i+=1
+        if(i==len(ara)):
+            print(ara)
+            break
         if(ara[i]=="Male" or ara[i]=="Female"):
             break
-    return i
-print(findnos(['2083-1575', 'Unika', 'Shrestha', 'Female', 'Gorkha', '1814']))
+    print(f"changed{ara}")   
+    ara=[ara[0]]+[' '.join(ara[1:-(len(ara)-i)])]+ara[i:]
+    return ara
