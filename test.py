@@ -6,7 +6,11 @@ with open("db.csv","r+") as csvfile:
     with open("db2.csv","r+") as nf:
         nfw=csv.writer(nf)
         for i,line in enumerate(cvrs):
-            nfw.writerow(findnos(line))
+            if((len(line)>5)):
+                nfw.writerow(line[:3]+[line[3]+' '+line[4]]+[line[5]])
+            else:
+                nfw.writerow(line)
+            # nfw.writerow(findnos(line))
                 # nfw.writerow(clearts(line))
                 # nfw.writerow(line) 
         # for lines in nfr:
