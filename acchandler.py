@@ -1,10 +1,17 @@
 def sepno(no):
     i=0
-    while (no[i].isdigit() or no[i]=='-'):
-        i+=1
-        if(i==len(no)):
-            break
-    return i;
+    if(no[0].isdigit()):
+        while (no[i].isdigit() or no[i]=='-'):
+            i+=1
+            if(i==len(no)):
+                return "no"
+                break
+    else:
+        while (no[i].isalpha() or no[i]==' '):
+            i+=1
+            if(i==len(no)):
+                break  
+    return i
 def separate(arr,m):
     first="" 
     for i in range(1,sepno(arr[m])+1):
@@ -27,3 +34,6 @@ def findnos(ara):
     print(f"changed{ara}")   
     ara=[ara[0]]+[' '.join(ara[1:-(len(ara)-i)])]+ara[i:]
     return ara
+def joints(arrray,m,n):
+    arrray=[arrray[:(m)]+[' '.join(arrray[m:(len(arrray)-1)])]+arrray[(n):]]
+    return arrray
