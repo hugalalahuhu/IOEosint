@@ -35,5 +35,7 @@ def findnos(ara):
     ara=[ara[0]]+[' '.join(ara[1:-(len(ara)-i)])]+ara[i:]
     return ara
 def joints(arrray,m,n):
-    arrray=[arrray[:(m)]+[' '.join(arrray[m:(len(arrray)-1)])]+arrray[(n):]]
+    arrray=arrray[:(m)]+[' '.join(arrray[m:(len(arrray)-1)])]+arrray[(n):]
     return arrray
+
+print(joints(['2083-4732', 'Aayush Poudel', 'Male', 'Nawalparasi east', '6710'],3,4))

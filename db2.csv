@@ -115,7 +115,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-5750,Aakash Kumar Shah,Male,Dhanusha,3841
 2083-10065,Aakash Pandey,Male,Kapilbastu,1881
 2083-8034,Aakash Pariyar,Male,Surkhet,2074
-"['2083-5918', 'Aakash Pasi', 'Male', 'Nawalparasi west', '2949']"
+2083-5918,Aakash Pasi,Male,Nawalparasi west,2949
 2083-1290,Aakash Pokhrel,Male,Chitawan,3726
 2083-3456,Aakash Raja Shahi,Male,Dadeldhura,4621
 2083-4669,Aakash Rana Magar,Male,Parbat,3139
@@ -164,7 +164,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-9865,Aarati Thakur,Female,Sarlahi,6317
 2083-80,Aarav Koirala,Male,Nuwakot,674
 2083-7233,Aarav Thakur,Male,Dhanusha,4362
-"['2083-9845', 'Aarbar Bhab Gaire', 'Male', 'Nawalparasi east', '6263']"
+2083-9845,Aarbar Bhab Gaire,Male,Nawalparasi east,6263
 2083-1467,Aarit Bc,Male,Rupandehi,6106
 2083-9775,Aarjal Bhattarai,Male,Kathmandu,194
 2083-528,Aarjan Adhikari,Male,Chitawan,3836
@@ -213,7 +213,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4359,Aaryan Khanal,Male,Gorkha,4147
 2083-9105,Aaryan Koirala,Male,Jhapa,1514
 2083-12026,Aaryan Koirala,Male,Kaski,1856
-"['2083-4440', 'Aaryan Lamsal', 'Male', 'Nawalparasi east', '1018']"
+2083-4440,Aaryan Lamsal,Male,Nawalparasi east,1018
 2083-7162,Aaryan Man Shrestha,Male,Lalitpur,4590
 2083-1829,Aaryan Panday,Male,Mahottari,2923
 2083-9125,Aaryan Rai,Male,Sarlahi,6495
@@ -251,7 +251,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-9004,Aashish Dhungana,Male,Baglung,2826
 2083-1962,Aashish G.C.,Male,Gulmi,6529
 2083-8188,Aashish Kafle,Male,Bhaktapur,6750
-"['2083-1768', 'Aashish Kafle', 'Male', 'Nawalparasi west', '2795']"
+2083-1768,Aashish Kafle,Male,Nawalparasi west,2795
 2083-912,Aashish Khanal,Male,Gulmi,1346
 2083-2376,Aashish Khanal,Male,Arghakhanchi,5386
 2083-8001,Aashish Kumar Chaudhary,Male,Saptari,649
@@ -309,7 +309,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-2958,Aayam Acharya,Male,Chitawan,1541
 2083-9766,Aayam Adhikari,Male,Kathmandu,2950
 2083-5135,Aayam Basnet,Male,Sunsari,580
-"['2083-104', 'Aayam Dhakal', 'Male', 'Nawalparasi west', '6891']"
+2083-104,Aayam Dhakal,Male,Nawalparasi west,6891
 2083-10195,Aayam K.C.,Male,Gulmi,3969
 2083-11918,Aayam Paudel,Male,Chitawan,3821
 2083-10496,Aayam Paudel,Male,Bhaktapur,3071
@@ -320,7 +320,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-3163,Aayod Dhakal,Male,Makwanpur,507
 2083-5949,Aayus Poudel,Male,Rupandehi,4151
 2083-6463,Aayusa Sapkota,Female,Rautahat,3772
-"['2083-124', 'Aayush Acharya', 'Male', 'Nawalparasi east', '4194']"
+2083-124,Aayush Acharya,Male,Nawalparasi east,4194
 2083-9795,Aayush Acharya,Male,Dang,4501
 2083-2723,Aayush Adhikari,Male,Kaski,3004
 2083-1484,Aayush Adhikari,Male,Nuwakot,2759
@@ -328,10 +328,10 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-7837,Aayush Adhikari,Male,Kaski,6167
 2083-7253,Aayush Adhikari,Male,Sindhupalchok,4984
 2083-8897,Aayush Airee,Male,Kanchanpur,6089
-"['2083-9406', 'Aayush Aryal', 'Male', 'Nawalparasi west', '4645']"
+2083-9406,Aayush Aryal,Male,Nawalparasi west,4645
 2083-6592,Aayush Baral,Male,Arghakhanchi,2815
 2083-11275,Aayush Basnet,Male,Dolakha,5287
-"['2083-4756', 'Aayush Bastakoti', 'Male', 'Nawalparasi east', '6663']"
+2083-4756,Aayush Bastakoti,Male,Nawalparasi east,6663
 2083-5632,Aayush Belbase,Male,Arghakhanchi,4161
 2083-250,Aayush Bhandari,Male,Gulmi,5340
 2083-6885,Aayush Bharati,Male,Sindhupalchok,396
@@ -370,7 +370,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4092,Aayush Kumar Yadav,Male,Sunsari,896
 2083-815,Aayush Kumar Yadav,Male,Mahottari,1214
 2083-1805,Aayush Mahaseth,Male,Siraha,4608
-"['2083-10593', 'Aayush Mahato', 'Male', 'Nawalparasi east', '6508']"
+2083-10593,Aayush Mahato,Male,Nawalparasi east,6508
 2083-12211,Aayush Mainali,Male,Kavrepalanchok,3324
 2083-10881,Aayush Man Shrestha,Male,Kathmandu,5158
 2083-8294,Aayush Man Singh Silwal,Male,Bhaktapur,4815
@@ -388,7 +388,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-3000,Aayush Phuyal,Male,Terhathum,879
 2083-1620,Aayush Poudel,Male,Kaski,646
 2083-2362,Aayush Poudel,Male,Bhaktapur,243
-"['2083-4732', 'Aayush Poudel', 'Male', 'Nawalparasi east', '6710']"
+2083-4732,Aayush Poudel,Male,Nawalparasi east,6710
 2083-10135,Aayush Prasad Joshi,Male,Kanchanpur,1040
 2083-5986,Aayush Rai,Male,Dhankuta,3231
 2083-679,Aayush Rana,Male,Rupandehi,2829
@@ -406,7 +406,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-12181,Aayusha Awasthi,Female,Kanchanpur,4876
 2083-913,Aayusha Bhatta,Female,Kailali,2311
 2083-11042,Aayusha Chaulagain,Female,Kavrepalanchok,2197
-"['2083-7577', 'Aayusha Gurung', 'Female', 'Nawalparasi east', '2976']"
+2083-7577,Aayusha Gurung,Female,Nawalparasi east,2976
 2083-4614,Aayusha Koirala,Female,Tanahun,2796
 2083-10509,Aayusha Lamichhane,Female,Nuwakot,5390
 2083-4843,Aayusha Sapkota,Female,Kathmandu,2045
@@ -492,7 +492,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-3107,Abhishek Nepali,Male,Okhaldhunga,6105
 2083-6866,Abhishek Oli,Male,Banke,1775
 2083-12312,Abhishek Parajuli,Male,Bhaktapur,4812
-"['2083-1922', 'Abhishek Paudel', 'Male', 'Nawalparasi west', '5727']"
+2083-1922,Abhishek Paudel,Male,Nawalparasi west,5727
 2083-7080,Abhishek Paudel,Male,Ramechhap,684
 2083-4705,Abhishek Rimal,Male,Lamjung,4983
 2083-9662,Abhishek Sigdel,Male,Kathmandu,1199
@@ -534,10 +534,10 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-9005,Abiral Rimal,Male,Lamjung,6902
 2083-10247,Abiral Shrestha,Male,Kathmandu,2042
 2083-1091,Abiral Thapa,Male,Baglung,4872
-"['2083-470', 'Abish Sigdel', 'Male', 'Nawalparasi east', '3578']"
+2083-470,Abish Sigdel,Male,Nawalparasi east,3578
 2083-1035,Abisha Sigdel,Female,Kathmandu,5990
 2083-9882,Abishek Adhikari,Male,Palpa,4448
-"['2083-1763', 'Abishek Gurau', 'Male', 'Nawalparasi east', '4403']"
+2083-1763,Abishek Gurau,Male,Nawalparasi east,4403
 2083-4625,Abishek Kandel,Male,Kathmandu,6634
 2083-9475,Abishek Katuwal,Male,Sankhuwasabha,5574
 2083-1312,Abishek Khatri,Male,Baglung,859
@@ -644,7 +644,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1433,Ajad Alam,Male,Bara,5452
 2083-8084,Ajay K.C.,Male,Pyuthan,6252
 2083-11624,Ajay Kumar Goit,Male,Siraha,5130
-"['2083-294', 'Ajay Kumar Kurmi', 'Male', 'Nawalparasi west', '3346']"
+2083-294,Ajay Kumar Kurmi,Male,Nawalparasi west,3346
 2083-5493,Ajay Kumar Mandal,Male,Morang,3762
 2083-6549,Ajay Oli,Male,Dang,6797
 2083-7367,Ajbin Koirala,Male,Sunsari,3238
@@ -711,7 +711,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-5916,Aman Jaiswal,Male,Rautahat,2906
 2083-1094,Aman Khadka,Male,Bhaktapur,942
 2083-5211,Aman Kuamr Sah,Male,Siraha,7048
-"['2083-12360', 'Aman Kumal', 'Male', 'Nawalparasi east', '1727']"
+2083-12360,Aman Kumal,Male,Nawalparasi east,1727
 2083-3422,Aman Kumar Majhi,Male,Saptari,6139
 2083-7432,Aman Kumar Puri,Male,Parsa,5326
 2083-5372,Aman Kumar Sah,Male,Dhanusha,808
@@ -757,7 +757,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1653,Amitabha Man Shakya,Male,Rupandehi,806
 2083-6525,Amitya Rajak,Male,Rupandehi,7073
 2083-2046,Ammar Roka,Male,Pyuthan,6747
-"['2083-11958', 'Amnsh Bishwakarma', 'Male', 'Nawalparasi west', '6937']"
+2083-11958,Amnsh Bishwakarma,Male,Nawalparasi west,6937
 2083-10181,Amogh Dahal,Male,Sarlahi,6186
 2083-10859,Amogh Raj Rijal,Male,Bhaktapur,5347
 2083-5530,Amol Nepal,Male,Nuwakot,6587
@@ -932,7 +932,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-12254,Ankit Subedi,Male,Jhapa,5754
 2083-11008,Ankit Thapa,Male,Sarlahi,5948
 2083-3312,Ankit Thapa,Male,Ilam,822
-"['2083-2637', 'Ankit Thapa', 'Male', 'Nawalparasi east', '4135']"
+2083-2637,Ankit Thapa,Male,Nawalparasi east,4135
 2083-5496,Ankit Timilsina,Male,Kaski,6150
 2083-6301,Ankit Tiwari,Male,Chitawan,313
 2083-6180,Ankit Yadav,Male,Saptari,7167
@@ -947,7 +947,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-11857,Anmol Bhandari,Male,Kaski,5008
 2083-5361,Anmol Dangi,Male,Taplejung,4835
 2083-545,Anmol Gahatraj,Male,Kaski,5253
-"['2083-2144', 'Anmol Gaire', 'Male', 'Nawalparasi east', '3424']"
+2083-2144,Anmol Gaire,Male,Nawalparasi east,3424
 2083-7197,Anmol K.C.,Male,Dolpa,6833
 2083-5534,Anmol Khadka,Male,Kaski,4038
 2083-6205,Anmol Khatri,Male,Arghakhanchi,4482
@@ -1001,7 +1001,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-8218,Anuj Dulal,Male,Lamjung,2018
 2083-7755,Anuj Gautam,Male,Rupandehi,1401
 2083-1760,Anuj Gautam,Male,Rupandehi,4499
-"['2083-3620', 'Anuj Gautam', 'Male', 'Nawalparasi west', '2350']"
+2083-3620,Anuj Gautam,Male,Nawalparasi west,2350
 2083-2395,Anuj Gautam Chhetri,Male,Rupandehi,539
 2083-971,Anuj Ghimire,Male,Dang,358
 2083-4324,Anuj Gurung,Male,Okhaldhunga,6367
@@ -1011,7 +1011,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1640,Anuj Kc,Male,Arghakhanchi,3407
 2083-11914,Anuj Khadka,Male,Sindhuli,3946
 2083-5148,Anuj Khanal,Male,Sunsari,1733
-"['2083-3793', 'Anuj Koirala', 'Male', 'Nawalparasi east', '1823']"
+2083-3793,Anuj Koirala,Male,Nawalparasi east,1823
 2083-11726,Anuj Kumar Basnet,Male,Sarlahi,4693
 2083-2651,Anuj Kumar Jha,Male,Mahottari,2185
 2083-1460,Anuj Lamichhane,Male,Kaski,5870
@@ -1023,7 +1023,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-6482,Anuj Shahi,Male,Sunsari,5071
 2083-2686,Anuj Sharma Pangeni,Male,Rupandehi,4354
 2083-4796,Anuj Subedi,Male,Chitawan,4273
-"['2083-9277', 'Anuj Subedi', 'Male', 'Nawalparasi east', '2451']"
+2083-9277,Anuj Subedi,Male,Nawalparasi east,2451
 2083-10331,Anuj Yadav,Male,Dhanusha,3195
 2083-2436,Anukaran Gaire,Male,Bhaktapur,1394
 2083-626,Anukul Pokhrel,Male,Bhaktapur,1173
@@ -1036,7 +1036,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-10238,Anup Gaurav Jha,Male,Mahottari,4084
 2083-9857,Anup Gharti,Male,Gulmi,6107
 2083-8216,Anup Hamal,Male,Jumla,6942
-"['2083-12095', 'Anup Kandel', 'Male', 'Nawalparasi east', '3206']"
+2083-12095,Anup Kandel,Male,Nawalparasi east,3206
 2083-9880,Anup Karki,Male,Gulmi,2868
 2083-7344,Anup Khatri,Male,Lamjung,1301
 2083-2064,Anup Kumar Dangaura Tharu,Male,Kailali,2470
@@ -1060,7 +1060,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1701,Anurag Bishwas,Male,Morang,541
 2083-12188,Anurag Gupta,Male,Bara,4314
 2083-5639,Anurag Jha,Male,Mahottari,1302
-"['2083-1585', 'Anurag Kandel', 'Male', 'Nawalparasi east', '2506']"
+2083-1585,Anurag Kandel,Male,Nawalparasi east,2506
 2083-5284,Anurag Kumar Jha,Male,Rautahat,3681
 2083-8064,Anurag Mandal,Male,Dhanusha,5828
 2083-8907,Anurag Parajuli,Male,Kavrepalanchok,7020
@@ -1113,7 +1113,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1790,Apar Baral,Male,Kaski,76
 2083-8338,Apar Bhattarai,Male,Kaski,2484
 2083-10729,Apara Subedi,Female,Bhaktapur,6118
-"['2083-9551', 'Apasara Kumari Gaund', 'Female', 'Nawalparasi west', '5988']"
+2083-9551,Apasara Kumari Gaund,Female,Nawalparasi west,5988
 2083-1305,Apeckshya Thapaliya,Female,Kathmandu,3494
 2083-2386,Apeksha Poudel,Female,Kaski,1414
 2083-11228,Apekshya Puri,Female,Lalitpur,5809
@@ -1137,27 +1137,27 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-6707,Arati Kunwar,Female,Kanchanpur,6936
 2083-8228,Arbaz Ansari,Male,Parsa,6371
 2083-3374,Arbendra Rawat,Male,Jumla,5084
-"['2083-6939', 'Arbin Sapkota', 'Male', 'Nawalparasi east', '5896']"
+2083-6939,Arbin Sapkota,Male,Nawalparasi east,5896
 2083-3246,Arbind Kumar Chaudhary,Male,Bara,5901
 2083-6354,Arbind Kumar Thakur,Male,Sarlahi,6060
 2083-11393,Arbind Kumhal,Male,Parsa,4478
 2083-5266,Archan Regmi,Male,Chitawan,7007
 2083-4953,Archana Ghimire,Female,Rupandehi,4321
-"['2083-1168', 'Archana Kewat', 'Female', 'Nawalparasi west', '1796']"
+2083-1168,Archana Kewat,Female,Nawalparasi west,1796
 2083-3615,Archana Kumari Patel,Female,Dhanusha,3630
 2083-8223,Archana Nepali,Female,Kaski,6007
 2083-6517,Areej Karki,Male,Sunsari,3454
 2083-1426,Areeya Tripathee,Female,Kaski,4540
 2083-3594,Arij Pokhrel,Male,Kaski,24
 2083-7703,Arik Shrestha,Male,Kathmandu,6414
-"['2083-8882', 'Arjan Khanal', 'Male', 'Nawalparasi west', '6073']"
+2083-8882,Arjan Khanal,Male,Nawalparasi west,6073
 2083-8108,Arjan Khanal,Male,Lamjung,519
 2083-5213,Arjan Poudel,Male,Tanahun,693
 2083-2998,Arjan Shrestha,Male,Sindhupalchok,5577
 2083-8772,Arjen Dhami,Male,Kathmandu,3675
 2083-11885,Arjit Silwal,Male,Dhading,6289
 2083-910,Arjoo Karn,Male,Morang,2598
-"['2083-1179', 'Arjun Kafle', 'Male', 'Nawalparasi west', '3174']"
+2083-1179,Arjun Kafle,Male,Nawalparasi west,3174
 2083-6240,Arjun Kumar Sah,Male,Bara,6427
 2083-5139,Arjun Parajuli,Male,Morang,3472
 2083-11795,Arjun Ray Yadav,Male,Dhanusha,719
@@ -1250,7 +1250,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-10923,Ashirbad Kattel,Male,Tanahun,3186
 2083-2716,Ashish Acharya,Male,Dailekh,170
 2083-1994,Ashish Babu B.K.,Male,Jajarkot,123
-"['2083-7617', 'Ashish Bashyal', 'Male', 'Nawalparasi west', '3570']"
+2083-7617,Ashish Bashyal,Male,Nawalparasi west,3570
 2083-5948,Ashish Bhandari,Male,Kailali,6055
 2083-6370,Ashish Chalise,Male,Kathmandu,722
 2083-6258,Ashish Chaudhary,Male,Dang,4860
@@ -1272,7 +1272,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-9154,Ashmit Basnet,Male,Jhapa,2741
 2083-3134,Ashogya Basnet,Female,Sindhupalchok,6651
 2083-10469,Ashok Aryal,Male,Gulmi,1390
-"['2083-7756', 'Ashok Bastakoti', 'Male', 'Nawalparasi east', '1374']"
+2083-7756,Ashok Bastakoti,Male,Nawalparasi east,1374
 2083-2934,Ashok Khadka,Male,Achham,132
 2083-12099,Ashok Kumar Chaudhary,Male,Saptari,5474
 2083-8053,Ashok Kumar Gupta,Male,Rautahat,4488
@@ -1292,7 +1292,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-9574,Asim Paudel,Male,Parbat,5481
 2083-7849,Asim Shrestha,Male,Kaski,1897
 2083-8801,Asim Subedi,Male,Lamjung,2466
-"['2083-4399', 'Asim Susling Magar', 'Male', 'Nawalparasi east', '3015']"
+2083-4399,Asim Susling Magar,Male,Nawalparasi east,3015
 2083-8746,Asim Thapa Magar,Male,Kaski,4335
 2083-4653,Asish Bohara,Male,Baitadi,6758
 2083-11174,Asmin Adhikari,Male,Sunsari,2335
@@ -1368,7 +1368,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-10161,Ayush Bohara,Male,Bajhang,7139
 2083-11721,Ayush Ghimire,Male,Morang,5178
 2083-10706,Ayush Ghimire,Male,Arghakhanchi,5521
-"['2083-2116', 'Ayush Ghimire', 'Male', 'Nawalparasi east', '1654']"
+2083-2116,Ayush Ghimire,Male,Nawalparasi east,1654
 2083-327,Ayush Gyawali,Male,Arghakhanchi,750
 2083-3276,Ayush Jung Basnet,Male,Dhankuta,353
 2083-2204,Ayush Kaphle,Male,Syangja,4479
@@ -1401,7 +1401,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-154,Balram Mandal,Male,Sunsari,4801
 2083-6646,Balsundar Saugat Sapkota,Male,Sindhupalchok,3757
 2083-10888,Bandana Aryal,Female,Rupandehi,3602
-"['2083-1765', 'Bandana Basnet', 'Female', 'Nawalparasi east', '6660']"
+2083-1765,Bandana Basnet,Female,Nawalparasi east,6660
 2083-8888,Bandana Gupta,Female,Mahottari,6890
 2083-7374,Bansh Raj Bhagat,Male,Dhanusha,6127
 2083-2933,Bansika Gautam,Female,Kathmandu,6006
@@ -1440,7 +1440,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4205,Bhagawan Kadariya,Male,Lamjung,5667
 2083-8391,Bhakta Sunar,Male,Humla,6671
 2083-791,Bhalasa Tuladhar,Female,Kathmandu,2083
-"['2083-10289', 'Bhanu Khanal', 'Male', 'Nawalparasi east', '2869']"
+2083-10289,Bhanu Khanal,Male,Nawalparasi east,2869
 2083-5374,Bhanu Pratap Sah,Male,Saptari,6985,Withheld
 2083-10191,Bhanu Thapa Magar,Male,Ramechhap,5428
 2083-3120,Bharat Chaudhary,Male,Kanchanpur,349
@@ -1492,10 +1492,10 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-3824,Bibas Poudel,Male,Kapilbastu,2498
 2083-3153,Bibash Acharya,Male,Dhading,2979
 2083-4124,Bibash Bhusal,Male,Gulmi,2800
-"['2083-205', 'Bibash Kafle', 'Male', 'Nawalparasi east', '1960']"
+2083-205,Bibash Kafle,Male,Nawalparasi east,1960
 2083-10016,Bibash Khanal,Male,Gorkha,1382
 2083-11318,Bibash Paudyal,Male,Rupandehi,4826
-"['2083-3248', 'Bibash Pokhrel', 'Male', 'Nawalparasi east', '2953']"
+2083-3248,Bibash Pokhrel,Male,Nawalparasi east,2953
 2083-1360,Bibash Poudel,Male,Nuwakot,894
 2083-1678,Bibash Thapa,Male,Kapilbastu,110
 2083-11580,Bibeak Jogi,Male,Kavrepalanchok,4567
@@ -1512,7 +1512,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4980,Bibek Gurung,Male,Tanahun,4476
 2083-2316,Bibek Jung Shamsher Thapa,Male,Chitawan,2232
 2083-1483,Bibek Khadka,Male,Surkhet,2324
-"['2083-316', 'Bibek Khanal', 'Male', 'Nawalparasi east', '1155']"
+2083-316,Bibek Khanal,Male,Nawalparasi east,1155
 2083-6422,Bibek Kumar,Male,Mahottari,1762
 2083-8280,Bibek Kumar Mahato,Male,Mahottari,6222
 2083-693,Bibek Kumar Nayak,Male,Siraha,5258
@@ -1575,7 +1575,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-7974,Bidith Aryal,Male,Kathmandu,781
 2083-1694,Bidur Bhattarai,Male,Rupandehi,2092
 2083-1429,Bidur Neupane,Male,Kaski,979
-"['2083-11190', 'Bidur Pokhrel', 'Male', 'Nawalparasi west', '2902']"
+2083-11190,Bidur Pokhrel,Male,Nawalparasi west,2902
 2083-10291,Bidwan Shrestha,Male,Kathmandu,7144
 2083-10989,Bidya Sah,Female,Sunsari,5206
 2083-7084,Bigyan Bhandari,Male,Kathmandu,626
@@ -1583,7 +1583,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4411,Bigyan Kafle,Male,Udayapur,3750
 2083-5298,Bigyan Pokhrel,Male,Jhapa,4465
 2083-7460,Bigyan Rai,Male,Bhojpur,1661
-"['2083-1721', 'Bigyan Raj Kadariya', 'Male', 'Nawalparasi east', '1171']"
+2083-1721,Bigyan Raj Kadariya,Male,Nawalparasi east,1171
 2083-10352,Bigyan Rasaili,Male,Sunsari,2062
 2083-981,Bigyan Thapa,Male,Chitawan,2592
 2083-82,Bigyata Parajuli,Female,Palpa,5270
@@ -1616,7 +1616,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-10365,Bikash Bist,Male,Kanchanpur,2334
 2083-3231,Bikash Bohara,Male,Baitadi,5417
 2083-11951,Bikash Khadka,Male,Dolakha,6921
-"['2083-9955', 'Bikash Koiri', 'Male', 'Nawalparasi west', '5714']"
+2083-9955,Bikash Koiri,Male,Nawalparasi west,5714
 2083-485,Bikash Kumar Sah,Male,Sarlahi,5430
 2083-4305,Bikash Kumar Sah,Male,Morang,3210
 2083-817,Bikash Mahata,Male,Kanchanpur,4343
@@ -1652,8 +1652,8 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-812,Bimal Kumar Thapa,Male,Dailekh,533
 2083-1241,Bimal Prasad Joshi,Male,Baitadi,119
 2083-2869,Bimal Rajbhandari,Male,Kathmandu,149
-"['2083-7104', 'Bimal Sharma', 'Male', 'Nawalparasi west', '212']"
-"['2083-2312', 'Bimal Thapa', 'Male', 'Nawalparasi west', '1560']"
+2083-7104,Bimal Sharma,Male,Nawalparasi west,212
+2083-2312,Bimal Thapa,Male,Nawalparasi west,1560
 2083-5068,Bimal Thapa,Male,Dhading,3559
 2083-1959,Bimarsh Sigdel,Male,Bardiya,4012
 2083-8620,Bimarsha Adhikari,Male,Lamjung,3260
@@ -1681,7 +1681,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-9715,Binayak Mijar,Male,Dolakha,1319
 2083-6016,Binayak Paudel,Male,Kathmandu,6812
 2083-2080,Binayak Sedhai,Male,Lamjung,1743
-"['2083-12163', 'Binayak Timilsena', 'Male', 'Nawalparasi east', '2957']"
+2083-12163,Binayak Timilsena,Male,Nawalparasi east,2957
 2083-3301,Bindika Khadka,Female,Lalitpur,1975
 2083-10233,Bindu Rai,Female,Solukhumbu,6251
 2083-5774,Binisa Thapa,Female,Nuwakot,1357
@@ -1694,7 +1694,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-12229,Binit Khanal,Male,Jhapa,1799
 2083-7156,Binit Patel,Male,Parsa,3114
 2083-9721,Binita Bishwakarma,Female,Sindhuli,1176
-"['2083-3679', 'Binita Dhakal', 'Female', 'Nawalparasi west', '4275']"
+2083-3679,Binita Dhakal,Female,Nawalparasi west,4275
 2083-2632,Binita Joshi,Female,Kathmandu,3731
 2083-6747,Binita Khadka,Female,Kapilbastu,5395
 2083-9790,Binita Khatri,Female,Achham,5834
@@ -1729,7 +1729,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-8131,Bipin Mainali,Male,Chitawan,5406
 2083-222,Bipin Panta,Male,Dhading,3
 2083-3121,Bipin Paudel,Male,Parbat,1381
-"['2083-9579', 'Bipin Poudel', 'Male', 'Nawalparasi east', '5501']"
+2083-9579,Bipin Poudel,Male,Nawalparasi east,5501
 2083-3464,Bipin Poudel,Male,Kapilbastu,5852
 2083-4178,Bipin Prasad Bag,Male,Baitadi,4259
 2083-2759,Bipin Shah,Male,Achham,7093
@@ -1741,7 +1741,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-618,Biplab Khanal,Male,Kathmandu,2975
 2083-3253,Biplap Bati,Male,Bhaktapur,5974
 2083-7002,Biplap Chhetri,Male,Rupandehi,6012
-"['2083-11360', 'Biplav Dhakal', 'Male', 'Nawalparasi east', '5519']"
+2083-11360,Biplav Dhakal,Male,Nawalparasi east,5519
 2083-4956,Biplav Sapkota,Male,Chitawan,6486
 2083-1441,Biplav Shrestha,Male,Sindhuli,3802
 2083-7303,Biplov Rijal,Male,Banke,4619
@@ -1829,13 +1829,13 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-2564,Bishnu Khatri,Male,Sindhuli,779
 2083-8126,Bishnu Kohar,Male,Rupandehi,3065
 2083-17,Bishnu Kumar Gupta,Male,Bara,1056
-"['2083-11105', 'Bishnu Kumar Patel', 'Male', 'Nawalparasi west', '3869']"
-"['2083-9305', 'Bishnu Neupane', 'Male', 'Nawalparasi west', '3124']"
-"['2083-1454', 'Bishnu Pandey', 'Male', 'Nawalparasi west', '571']"
+2083-11105,Bishnu Kumar Patel,Male,Nawalparasi west,3869
+2083-9305,Bishnu Neupane,Male,Nawalparasi west,3124
+2083-1454,Bishnu Pandey,Male,Nawalparasi west,571
 2083-3943,Bishnu Pandey,Male,Rupandehi,1189
 2083-938,Bishnu Prasad Bhandari,Male,Kaski,4001
 2083-3690,Bishnu Regmi,Male,Achham,6759
-"['2083-10986', 'Bishodip Bastakoti', 'Male', 'Nawalparasi east', '5299']"
+2083-10986,Bishodip Bastakoti,Male,Nawalparasi east,5299
 2083-300,Bishow Banjade,Male,Arghakhanchi,980
 2083-11132,Bishowdeep Yadav,Male,Dang,5589
 2083-4180,Bishwadip Kadariya,Male,Jhapa,5327
@@ -1868,7 +1868,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-10011,Caron Bhandari,Male,Chitawan,3161
 2083-5315,Chabilal Pokharel,Male,Jhapa,861
 2083-4134,Chadani Joshi,Female,Doti,214
-"['2083-1732', 'Chadani Kasaudhan', 'Female', 'Nawalparasi west', '4798']"
+2083-1732,Chadani Kasaudhan,Female,Nawalparasi west,4798
 2083-5154,Chadani Kumari,Female,Kathmandu,2449
 2083-5856,Chahana G.C.,Female,Kathmandu,3990
 2083-3514,Chahana Neupane,Female,Surkhet,6144
@@ -1962,8 +1962,8 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-3851,Deeplove Regmi,Male,Baglung,3619
 2083-1259,Deepsa Shrestha,Female,Kathmandu,1656
 2083-10099,Deepsan Bhandari,Male,Sindhupalchok,5840
-"['2083-269', 'Deepson Adhikari', 'Male', 'Nawalparasi east', '1432']"
-"['2083-8355', 'Deepson B.K.', 'Male', 'Nawalparasi east', '6041']"
+2083-269,Deepson Adhikari,Male,Nawalparasi east,1432
+2083-8355,Deepson B.K.,Male,Nawalparasi east,6041
 2083-8152,Deepson Dahal,Male,Morang,4470
 2083-10096,Deepson Malla,Male,Dang,2573
 2083-5472,Deepsun Thapa,Male,Kaski,5092
@@ -2002,7 +2002,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-342,Dhawa Chhering Tamang,Male,Bhaktapur,5841
 2083-1631,Dhiraj Baniya,Male,Rupandehi,6053
 2083-5488,Dhiraj Basnet,Male,Morang,4681
-"['2083-4513', 'Dhiraj Khawas', 'Male', 'Nawalparasi west', '2810']"
+2083-4513,Dhiraj Khawas,Male,Nawalparasi west,2810
 2083-6686,Dhiraj Kumar Sahani,Male,Dhanusha,3575
 2083-161,Dhiraj Kumar Singh,Male,Dhanusha,1895
 2083-5720,Dhiraj Kumar Yadav,Male,Siraha,6312
@@ -2063,7 +2063,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-10880,Dikshya Subedi,Female,Dang,1131
 2083-707,Dikshyant Adhikari,Male,Kathmandu,2345
 2083-4239,Dikshyant Pandey,Male,Chitawan,6530
-"['2083-2537', 'Dikshyanta Kandel', 'Male', 'Nawalparasi east', '5447']"
+2083-2537,Dikshyanta Kandel,Male,Nawalparasi east,5447
 2083-1415,Dilasa Shrestha,Female,Dhading,4906
 2083-9510,Dilasha Khatiwada,Female,Chitawan,4261
 2083-11851,Dilben Shakya,Male,Lalitpur,6176
@@ -2139,7 +2139,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-8996,Dipesh Khadka,Male,Lamjung,1604
 2083-7531,Dipesh Khanal,Male,Syangja,2393
 2083-609,Dipesh Mahaseth,Male,Dhanusha,6228
-"['2083-5507', 'Dipesh Regmi', 'Male', 'Nawalparasi east', '6517']"
+2083-5507,Dipesh Regmi,Male,Nawalparasi east,6517
 2083-6988,Dipesh Shahi,Male,Jajarkot,3159
 2083-3008,Dipesh Shrestha,Male,Dolakha,2850
 2083-7975,Dipika Dhungel,Female,Jhapa,3577
@@ -2155,7 +2155,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-5395,Diplop Gautam,Male,Surkhet,5929
 2083-8810,Diplove Shrestha,Male,Pyuthan,6269,Withheld
 2083-202,Diprason Sapkota,Male,Kathmandu,6906
-"['2083-4837', 'Dipsan Pathak', 'Male', 'Nawalparasi east', '1932']"
+2083-4837,Dipsan Pathak,Male,Nawalparasi east,1932
 2083-5193,Dipsan Sharma,Male,Dang,59
 2083-1242,Dipsana Shrestha,Female,Palpa,5244
 2083-3924,Dipson Bhandari,Male,Banke,6806
@@ -2203,10 +2203,10 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1478,Diwash Lamichhane,Male,Kaski,993
 2083-8824,Diwash Neupane,Male,Lamjung,6372
 2083-2589,Diwash Pandey,Male,Syangja,299
-"['2083-3146', 'Diwash Parajuli', 'Male', 'Nawalparasi east', '6175']"
+2083-3146,Diwash Parajuli,Male,Nawalparasi east,6175
 2083-6380,Diwash Rimal,Male,Tanahun,2818
 2083-5411,Diwash Shivakotee,Male,Bara,1527
-"['2083-5302', 'Diwash Tiwari', 'Male', 'Nawalparasi east', '1640']"
+2083-5302,Diwash Tiwari,Male,Nawalparasi east,1640
 2083-455,Diwika Thapa Chhetri,Female,Kaski,5019
 2083-9553,Dixant Bhandari,Male,Banke,4082
 2083-3152,Dixit Badu,Male,Kailali,4882
@@ -2226,7 +2226,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-7475,Drishti Kapoor,Female,3456,Foreigner
 2083-2157,Drishya Acharya,Male,Gorkha,784
 2083-105,Drishya Aryal,Female,Rupandehi,2536
-"['2083-615', 'Drishya Pandey', 'Female', 'Nawalparasi east', '1745']"
+2083-615,Drishya Pandey,Female,Nawalparasi east,1745
 2083-4256,Drishya Thakur,Male,Dhanusha,925
 2083-11133,Drishya Upadhyay,Male,Kailali,3684
 2083-6419,Dristanta Nepal,Male,Sindhupalchok,2227
@@ -2296,7 +2296,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4420,Gaurab Adhikari,Male,Morang,4052
 2083-3250,Gaurab Gautam,Male,Bhaktapur,2882
 2083-2441,Gaurab Kakshapati,Male,Kathmandu,200
-"['2083-191', 'Gaurab Koirala', 'Male', 'Nawalparasi west', '2009']"
+2083-191,Gaurab Koirala,Male,Nawalparasi west,2009
 2083-4429,Gaurab Panday,Male,Gorkha,1603
 2083-8753,Gaurab Pandey,Male,Rupandehi,1629
 2083-4455,Gaurab Rajbanshi,Male,Jhapa,6062
@@ -2341,7 +2341,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-7125,Ghanshyam Yadav,Male,Saptari,4898
 2083-5950,Giren Oad,Male,Bajura,5131
 2083-3822,Girija Prasad Karki,Male,Gulmi,3986
-"['2083-9937', 'Giriraj Ghimire', 'Male', 'Nawalparasi west', '6505']"
+2083-9937,Giriraj Ghimire,Male,Nawalparasi west,6505
 2083-1876,Giriraj Paudel,Male,Parbat,4236
 2083-218,Giriraj Sah,Male,Dhanusha,6639
 2083-6994,Girish Pandey,Male,Kathmandu,4457
@@ -2356,14 +2356,14 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-5732,Gokul Kurumbang,Male,Bhaktapur,6273
 2083-947,Gokul Yadav,Male,Siraha,2332
 2083-7787,Goma Regmi,Female,Syangja,3579
-"['2083-1685', 'Gopal Krishna Bhandari', 'Male', 'Nawalparasi west', '2649']"
+2083-1685,Gopal Krishna Bhandari,Male,Nawalparasi west,2649
 2083-1459,Gopal Puri,Male,Pyuthan,952
 2083-12395,Gopal Sah,Male,Mahottari,4968
 2083-8964,Gopal Sah,Male,Siraha,5597
 2083-10930,Gopal Timilsina,Male,Achham,4748
 2083-7524,Gopal Yadav,Male,Siraha,4437
 2083-11945,Gopi Kishan Kushwaha,Male,Bara,3338
-"['2083-6290', 'Govind Kumar Gupta Teli', 'Male', 'Nawalparasi west', '3126']"
+2083-6290,Govind Kumar Gupta Teli,Male,Nawalparasi west,3126
 2083-7099,Govinda Bhusal,Male,Arghakhanchi,5053
 2083-8017,Govinda Kawar Yogi,Male,Dang,7075
 2083-1960,Gracy Maharjan,Female,Kathmandu,2623
@@ -2402,10 +2402,10 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-605,Hari Om Dahal,Male,Kailali,436
 2083-375,Hari Panday,Male,Dhading,2857
 2083-2197,Hari Poudel,Male,Bhaktapur,3765
-"['2083-5798', 'Hari Prasad Dhakal', 'Male', 'Nawalparasi west', '1717']"
+2083-5798,Hari Prasad Dhakal,Male,Nawalparasi west,1717
 2083-5352,Hari Pun,Male,Surkhet,3487
 2083-345,Hariom Air,Male,Baitadi,3917
-"['2083-8874', 'Hariom Yadav', 'Male', 'Nawalparasi west', '6122']"
+2083-8874,Hariom Yadav,Male,Nawalparasi west,6122
 2083-8214,Harish Bist,Male,Kanchanpur,6036
 2083-6310,Harish Datt Joshi,Male,Kailali,5724
 2083-9281,Harish Dhami,Male,Bajhang,6938
@@ -2554,12 +2554,12 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-8438,Ishwor Shrestha,Male,Dhading,3408
 2083-2203,Ishwor Silwal,Male,Dhading,594
 2083-9059,Ishwor Thapaliya,Male,Kathmandu,5237
-"['2083-1584', 'Ismanta Aryal', 'Male', 'Nawalparasi east', '3658']"
+2083-1584,Ismanta Aryal,Male,Nawalparasi east,3658
 2083-9359,Isnan Bhandari,Male,Sankhuwasabha,3939
 2083-589,Ivan Ghimire,Male,Chitawan,5960
 2083-5398,Ivan Neupane,Male,Jhapa,998
 2083-643,Ivana Poudyal,Female,Jhapa,2212
-"['2083-9355', 'Jabed Aalam Miya Mansoori', 'Male', 'Nawalparasi west', '3629']"
+2083-9355,Jabed Aalam Miya Mansoori,Male,Nawalparasi west,3629
 2083-7687,Jabik Subedi,Male,Parbat,5295
 2083-1750,Jagadish Kandel,Male,Nuwakot,1692
 2083-6528,Jagat Bahadur Purbachhane,Male,Sindhuli,1217
@@ -2579,7 +2579,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-10094,Janavi Jha,Female,Dhanusha,1219
 2083-1906,Janbi Rijal,Female,Dhading,1308
 2083-12302,Janesh Giri,Male,Bajura,4741,Withheld
-"['2083-3671', 'Janvee Kafle', 'Female', 'Nawalparasi east', '6628']"
+2083-3671,Janvee Kafle,Female,Nawalparasi east,6628
 2083-4184,Jasita Shahi,Female,Bajura,4253
 2083-2859,Jasmin Bajagain,Female,Kathmandu,2584
 2083-10394,Jasmine Adhikari,Female,Dhading,5606
@@ -2602,9 +2602,9 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-8442,Jayshankar Sah,Male,Siraha,209
 2083-7294,Jeebesh Manandhar,Male,Kavrepalanchok,6473
 2083-2423,Jeevan Kumar Yadav,Male,Siraha,7136
-"['2083-10765', 'Jeevan Mahato', 'Male', 'Nawalparasi east', '6258']"
+2083-10765,Jeevan Mahato,Male,Nawalparasi east,6258
 2083-1248,Jeewan Joshi,Male,Kailali,4266
-"['2083-5506', 'Jeewan Thapa', 'Male', 'Nawalparasi east', '6151']"
+2083-5506,Jeewan Thapa,Male,Nawalparasi east,6151
 2083-6437,Jemika Maharjan,Female,Lalitpur,7173
 2083-7299,Jenif Nagarkoti,Male,Bhaktapur,2220
 2083-3239,Jenish Aryal,Male,Makwanpur,3522
@@ -2618,7 +2618,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1457,Jenish Khatiwada,Male,Kathmandu,1391
 2083-5136,Jenish Khatri,Male,Sunsari,1198
 2083-2996,Jenish Maharjan,Male,Lalitpur,2011
-"['2083-9316', 'Jenish Neupane', 'Male', 'Nawalparasi west', '7052']"
+2083-9316,Jenish Neupane,Male,Nawalparasi west,7052
 2083-4489,Jenish Paudel,Male,Makwanpur,1758
 2083-5795,Jenish Prajapati,Male,Bhaktapur,2831
 2083-7179,Jenish Rai,Male,Khotang,5188
@@ -2690,8 +2690,8 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-9296,Kalpana Pal,Female,Kailali,6483
 2083-5578,Kalpana Timalsina,Female,Sindhupalchok,4093
 2083-3652,Kalpana Yadav,Female,Sarlahi,4890
-"['2083-6385', 'Kalpit Acharya', 'Male', 'Nawalparasi west', '2070']"
-"['2083-3770', 'Kalpit Sharma', 'Male', 'Nawalparasi east', '5215']"
+2083-6385,Kalpit Acharya,Male,Nawalparasi west,2070
+2083-3770,Kalpit Sharma,Male,Nawalparasi east,5215
 2083-715,Kalyan Adhikari,Male,Syangja,2575
 2083-4391,Kamal Bhandari,Male,Achham,4213
 2083-4053,Kamal Bhandari,Male,Kathmandu,6881
@@ -2699,7 +2699,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-3222,Kamal Kumar Shah,Male,Sunsari,2890
 2083-7799,Kamal Paudel,Male,Baglung,6417
 2083-4036,Kamal Prasad Rajbanshi,Male,Jhapa,278
-"['2083-2605', 'Kamal Sapkota', 'Male', 'Nawalparasi east', '2305']"
+2083-2605,Kamal Sapkota,Male,Nawalparasi east,2305
 2083-7650,Kamal Thapa,Male,Dailekh,1859
 2083-1083,Kamlesh Thapa,Male,Kanchanpur,3443
 2083-2979,Kanchan Dhakal,Female,Sindhupalchok,6874
@@ -2715,7 +2715,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-6215,Karan Kumar Singh,Male,Mahottari,6291
 2083-8281,Karan Rawat,Male,Surkhet,2310
 2083-12244,Karan Tamang Senchuri,Male,Sunsari,4453
-"['2083-3779', 'Karina Pandey', 'Female', 'Nawalparasi east', '4995']"
+2083-3779,Karina Pandey,Female,Nawalparasi east,4995
 2083-8259,Karina Sapkota,Female,Kavrepalanchok,3188
 2083-1828,Karishma Bhattarai,Female,Gulmi,1305
 2083-4090,Karishma Shrestha,Female,Kathmandu,3172
@@ -2756,7 +2756,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-6059,Keshab Kumar Chauhan,Male,Sunsari,3850
 2083-1739,Keshab Parsad Shiwakoti,Male,Dolakha,1924
 2083-1912,Keshab Yadav,Male,Dhanusha,1192
-"['2083-6912', 'Keshav Bhusal', 'Male', 'Nawalparasi east', '4792']"
+2083-6912,Keshav Bhusal,Male,Nawalparasi east,4792
 2083-12563,Keshav Kumar Chaudhary,Male,Mahottari,6412
 2083-7341,Keshav Kumar Thakur,Male,Mahottari,6788
 2083-9458,Keshika Sunuwar,Female,Sunsari,5297
@@ -2833,12 +2833,12 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4265,Kriman Basnet,Male,Kavrepalanchok,7127,Withheld
 2083-2079,Krinjan Pokhrel,Male,Kaski,5110
 2083-2880,Kripa Ghimire,Female,Kathmandu,4221
-"['2083-1662', 'Kripa Giri', 'Female', 'Nawalparasi west', '3138']"
+2083-1662,Kripa Giri,Female,Nawalparasi west,3138
 2083-9710,Kripa Kafle,Female,Syangja,2214
 2083-1921,Kripa Nepal,Female,Nuwakot,4007
 2083-607,Kripa Pandey,Female,Syangja,2241
 2083-5752,Kripa Paudel,Female,Bardiya,1428
-"['2083-6728', 'Kripa Rimal', 'Female', 'Nawalparasi east', '6653']"
+2083-6728,Kripa Rimal,Female,Nawalparasi east,6653
 2083-513,Kripa Sitaula,Female,Kathmandu,2461
 2083-7333,Kripan Aryal,Male,Rupandehi,3246
 2083-8769,Kripan Gurung,Male,Tanahun,4227
@@ -2864,13 +2864,13 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-7816,Krish Neupane,Male,Lamjung,2235
 2083-10647,Krish Neupane,Male,Nawalparasi east,703
 2083-1911,Krish Pudasaini,Male,Makwanpur,846
-"['2083-10648', 'Krish Sapkota', 'Male', 'Nawalparasi east', '2961']"
+2083-10648,Krish Sapkota,Male,Nawalparasi east,2961
 2083-2730,Krish Shah,Male,Siraha,1504
 2083-7580,Krish Sharma,Male,Dhanusha,328
 2083-2128,Krish Shrestha,Male,Kathmandu,364
 2083-1307,Krish Tamrakar,Male,Kavrepalanchok,1641
 2083-10140,Krish Thakur,Male,Dhanusha,1425
-"['2083-5027', 'Krish Tiwari', 'Male', 'Nawalparasi west', '3595']"
+2083-5027,Krish Tiwari,Male,Nawalparasi west,3595
 2083-3819,Krish Uranw,Male,Sunsari,1187
 2083-3465,Krisha Devkota,Female,Kaski,1709
 2083-3168,Krisha Phelu,Female,Bhaktapur,2146
@@ -2889,7 +2889,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-3923,Krishma Shrestha,Female,Kathmandu,1686
 2083-10867,Krishna Acharya,Female,Arghakhanchi,4729
 2083-10379,Krishna Bahadur Gurung,Male,Dhading,6949
-"['2083-7361', 'Krishna Bahadur Thada Magar', 'Male', 'Nawalparasi east', '6356']"
+2083-7361,Krishna Bahadur Thada Magar,Male,Nawalparasi east,6356
 2083-11083,Krishna Bhusal,Male,Palpa,561
 2083-2466,Krishna Budhathoki,Male,Salyan,6125
 2083-5348,Krishna Chandra Thakur,Male,Siraha,5982
@@ -2902,7 +2902,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-8559,Krishna Kumar Thakur,Male,Mahottari,3439
 2083-850,Krishna Kumhar Pandit,Male,Parsa,1689
 2083-5409,Krishna Mahato,Male,Parsa,327
-"['2083-4451', 'Krishna Mani Giri', 'Male', 'Nawalparasi west', '6615']"
+2083-4451,Krishna Mani Giri,Male,Nawalparasi west,6615
 2083-6154,Krishna Neupane,Male,Kavrepalanchok,6467
 2083-4564,Krishna Poddar,Male,Sunsari,4584
 2083-8379,Krishna Prasad Ghimire,Male,Ramechhap,2684
@@ -2916,13 +2916,13 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-10760,Krishna Yadav,Male,Siraha,1540
 2083-12397,Krishnam Gupta,Male,Kapilbastu,2546
 2083-2174,Krishnanand Mishra,Male,Saptari,552
-"['2083-143', 'Krishti Jaiswal', 'Female', 'Nawalparasi west', '1183']"
+2083-143,Krishti Jaiswal,Female,Nawalparasi west,1183
 2083-847,Krishtina Neupane,Female,Kathmandu,1132
 2083-3199,Krishu Kashyap,Male,Mahottari,3464
 2083-1729,Kristi Adhikari,Female,Dhanusha,881
 2083-6221,Kristin Bhattarai,Female,Kavrepalanchok,5016
 2083-8786,Kristina Dhital,Female,Gorkha,5726
-"['2083-26', 'Kristina Ghimire', 'Female', 'Nawalparasi west', '6804']"
+2083-26,Kristina Ghimire,Female,Nawalparasi west,6804
 2083-2655,Kristina Karki,Female,Ramechhap,771
 2083-7805,Kristina Khanal,Female,Arghakhanchi,3949
 2083-3050,Kristina Sigdel,Female,Tanahun,2027
@@ -2943,7 +2943,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-2245,Kritan Wagle,Male,Nuwakot,517
 2083-3767,Kritanjali Yadav,Female,Sarlahi,2103
 2083-6246,Kritarth Jung Thapa,Male,Kathmandu,1989
-"['2083-4914', 'Kriteeka Pathak', 'Female', 'Nawalparasi east', '1703']"
+2083-4914,Kriteeka Pathak,Female,Nawalparasi east,1703
 2083-6414,Kritesh Bhattarai,Male,Kathmandu,1814
 2083-505,Kritesh Pandit,Male,Chitawan,5377
 2083-2530,Kriti Devkota,Female,Gorkha,5598
@@ -2970,7 +2970,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-2120,Kshitij Neupane,Male,Kathmandu,5104
 2083-12066,Kshitiz Chaudhary,Male,Kapilbastu,4702
 2083-4521,Kshitiz Ghimire,Male,Udayapur,704
-"['2083-4340', 'Kshitiz Sunar', 'Male', 'Nawalparasi west', '4517']"
+2083-4340,Kshitiz Sunar,Male,Nawalparasi west,4517
 2083-7306,Kuldeep Raj Joshi,Male,Kathmandu,3835
 2083-2781,Kuldip Dahit,Male,Dang,3971
 2083-2638,Kuldip Khanal,Male,Kathmandu,3003
@@ -3109,7 +3109,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-12120,Mahesh Bitalu,Male,Chitawan,566
 2083-10580,Mahesh Chaudhary,Male,Bara,3778
 2083-3574,Mahesh Chunara,Male,Kanchanpur,598
-"['2083-710', 'Mahesh Pangeni', 'Male', 'Nawalparasi west', '241']"
+2083-710,Mahesh Pangeni,Male,Nawalparasi west,241
 2083-3745,Mahesh Pant,Male,Baitadi,5218
 2083-5167,Mahesh Tamang,Male,Kathmandu,5208
 2083-227,Mahesh Thapaliya,Male,Nuwakot,2246
@@ -3140,7 +3140,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-12164,Mandesh Thakur Hajam,Male,Bara,5780
 2083-9376,Mandip Kumar Chaurasiya,Male,Parsa,2051
 2083-6015,Mandip Mahat,Male,Lalitpur,3036
-"['2083-6381', 'Mandip Mahato', 'Male', 'Nawalparasi east', '6932']"
+2083-6381,Mandip Mahato,Male,Nawalparasi east,6932
 2083-4157,Mandip Paudel,Male,Tanahun,1463
 2083-2175,Mandip Pokhrel,Male,Syangja,360
 2083-736,Mandip Rai,Male,Sunsari,1741
@@ -3176,7 +3176,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4069,Manish Kumar Yadav,Male,Dhanusha,2485
 2083-6185,Manish Kumar Yadav,Male,Siraha,5700
 2083-10043,Manish Neupane,Male,Lamjung,3018
-"['2083-10966', 'Manish Pandey', 'Male', 'Nawalparasi east', '6304']"
+2083-10966,Manish Pandey,Male,Nawalparasi east,6304
 2083-1304,Manish Pandeya,Male,Dang,4887
 2083-1807,Manish Paudel,Male,Arghakhanchi,4647
 2083-797,Manish Raj Pokharel,Male,Kathmandu,2079
@@ -3188,11 +3188,11 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-11656,Manish Thakur,Male,Mahottari,7031
 2083-739,Manisha Bhatta,Female,Dadeldhura,2707
 2083-7846,Manisha Dhungel,Female,Kavrepalanchok,658
-"['2083-588', 'Manisha Gautam', 'Female', 'Nawalparasi east', '4344']"
+2083-588,Manisha Gautam,Female,Nawalparasi east,4344
 2083-9560,Manisha Jaiswal,Female,Bara,6860
 2083-5078,Manisha Lama,Female,Kavrepalanchok,4139
 2083-4264,Manisha Mandal,Female,Saptari,1354
-"['2083-9259', 'Manisha Pandey', 'Female', 'Nawalparasi west', '4598']"
+2083-9259,Manisha Pandey,Female,Nawalparasi west,4598
 2083-1425,Manisha Regmi,Female,Chitawan,3093
 2083-8366,Manisha Tamang,Female,Ramechhap,6967
 2083-4507,Manjeel Chhetry,Male,Kaski,723
@@ -3203,7 +3203,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-2154,Manjil Lama,Male,Chitawan,793
 2083-2100,Manjil Niraula,Male,Sunsari,1262
 2083-6165,Manjil Rai,Male,Jhapa,5756
-"['2083-318', 'Manjil Sapkota', 'Male', 'Nawalparasi east', '1906']"
+2083-318,Manjil Sapkota,Male,Nawalparasi east,1906
 2083-755,Manjil Shahu,Male,Kanchanpur,2736,Withheld
 2083-6807,Manjil Thapa,Male,Kathmandu,6516
 2083-1287,Manjila Ojha,Female,Dhankuta,422
@@ -3240,7 +3240,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-994,Mayank Adhikari,Male,Kathmandu,3053
 2083-60,Mayank Bhusal,Male,Arghakhanchi,387
 2083-4031,Mayank Jha,Male,Morang,2533
-"['2083-7737', 'Mayank Rauniyar', 'Male', 'Nawalparasi east', '2487']"
+2083-7737,Mayank Rauniyar,Male,Nawalparasi east,2487
 2083-6318,Mayank Shah,Male,Bhaktapur,6138
 2083-3714,Mayukh Timilsina,Male,Sunsari,4045
 2083-8785,Md Abdul Wahid,Male,Siraha,6823
@@ -3503,7 +3503,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-8233,Niraj Pathak,Male,Syangja,4156
 2083-4936,Niraj Ray,Male,Sarlahi,6811
 2083-450,Niraj Yadav,Male,Siraha,5689
-"['2083-9307', 'Nirajan Aryal', 'Male', 'Nawalparasi west', '2244']"
+2083-9307,Nirajan Aryal,Male,Nawalparasi west,2244
 2083-1806,Nirajan Budha,Male,Jumla,4544
 2083-2057,Nirajan Gaire,Male,Baglung,5355
 2083-4130,Nirajan Gharti,Male,Rukum west,6090
@@ -3561,7 +3561,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-8606,Nisa Gharti Magar,Female,Gulmi,6494
 2083-2048,Nischal Bastola,Male,Tanahun,45
 2083-1211,Nischal Bhandari,Male,Rupandehi,5309
-"['2083-10569', 'Nischal Bishwakarma', 'Male', 'Nawalparasi east', '4715']"
+2083-10569,Nischal Bishwakarma,Male,Nawalparasi east,4715
 2083-2021,Nischal Budhathoki,Male,Morang,382
 2083-3938,Nischal Budhathoki Magar,Male,Rupandehi,6899
 2083-3317,Nischal Chand,Male,Kanchanpur,4191
@@ -3577,7 +3577,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1882,Nischal Khatiwada,Male,Dhading,2038
 2083-4551,Nischal Khyaju,Male,Bhaktapur,2258
 2083-4248,Nischal Koirala,Male,Morang,5009
-"['2083-11800', 'Nischal Kunwar', 'Male', 'Nawalparasi west', '4856']"
+2083-11800,Nischal Kunwar,Male,Nawalparasi west,4856
 2083-9409,Nischal Lamsal,Male,Siraha,5654
 2083-6100,Nischal Mahar,Male,Salyan,104
 2083-7684,Nischal Maraseni,Male,Dang,6188
@@ -3642,7 +3642,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-5310,Nishchal Raj Poudel,Male,Parbat,6488
 2083-4621,Nishchal Shrestha,Male,Gorkha,514
 2083-5069,Nishesh Poudel,Male,Morang,2837
-"['2083-3206', 'Nishesh Poudel', 'Male', 'Nawalparasi east', '6898']"
+2083-3206,Nishesh Poudel,Male,Nawalparasi east,6898
 2083-11959,Nishesh Ulak,Male,Kavrepalanchok,6195
 2083-2623,Nista Acharya,Female,Bardiya,6421
 2083-582,Nistha Shrestha,Female,Bhaktapur,3262
@@ -3758,9 +3758,9 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-8578,Parashar Joshi,Male,Bajura,4514
 2083-2550,Paraswor Neupane,Male,Parbat,4931
 2083-11035,Parbat Dahal,Male,Kaski,4350
-"['2083-10807', 'Parbesh Aryal', 'Male', 'Nawalparasi east', '3495']"
+2083-10807,Parbesh Aryal,Male,Nawalparasi east,3495
 2083-4274,Parchetash Dhakal,Male,Kathmandu,5382
-"['2083-9821', 'Pardip Kunwar', 'Male', 'Nawalparasi east', '2859']"
+2083-9821,Pardip Kunwar,Male,Nawalparasi east,2859
 2083-2004,Pari Adhikari,Female,Kapilbastu,3521
 2083-952,Parichit Bhandari,Male,Kailali,2886
 2083-3814,Paridhi Adhikari,Female,Kathmandu,4374
@@ -3771,7 +3771,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-2013,Parinam Bhandari,Male,Panchthar,6573
 2083-7336,Pariskar Poudel,Male,Parbat,905
 2083-3907,Pariskrit Niraula,Male,Morang,4781
-"['2083-2058', 'Paritosh Sigdel', 'Male', 'Nawalparasi east', '2908']"
+2083-2058,Paritosh Sigdel,Male,Nawalparasi east,2908
 2083-2551,Parkash Chalaune,Male,Achham,6677
 2083-10222,Parlad Kumar Mandal,Male,Dhanusha,6916
 2083-7483,Parlee Khadka,Male,Bhaktapur,1771
@@ -3832,26 +3832,26 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-7590,Prabesh Maharjan,Male,Kathmandu,5255
 2083-1638,Prabesh Malla,Male,Rukum west,2774
 2083-4249,Prabesh Neupane,Male,Syangja,4451
-"['2083-7324', 'Prabesh Neupane', 'Male', 'Nawalparasi west', '1690']"
+2083-7324,Prabesh Neupane,Male,Nawalparasi west,1690
 2083-4706,Prabesh Paudyal,Male,Gulmi,181
 2083-6257,Prabesh Pokhrel,Male,Kapilbastu,3840
 2083-5119,Prabesh Poudel,Male,Syangja,5055
 2083-11091,Prabesh Rokaya,Male,Jajarkot,6001
 2083-120,Prabesh Sharma,Male,Baglung,239
-"['2083-6615', 'Prabesh Shrestha', 'Male', 'Nawalparasi east', '1592']"
+2083-6615,Prabesh Shrestha,Male,Nawalparasi east,1592
 2083-7991,Prabesh Tripathi,Male,Kaski,2477
 2083-5473,Prabhakar Panta,Male,Kavrepalanchok,314
 2083-5075,Prabhakaran Kumar Sah,Male,Rautahat,6444
 2083-267,Prabhas Budhathoki,Male,Sindhupalchok,3875
 2083-4693,Prabhash Das,Male,Saptari,5985
 2083-9770,Prabhat Bhlon,Male,Kathmandu,6979,Withheld
-"['2083-1057', 'Prabhat Chapagain', 'Male', 'Nawalparasi east', '3644']"
+2083-1057,Prabhat Chapagain,Male,Nawalparasi east,3644
 2083-8441,Prabhat Chaudhary Tharu,Male,Saptari,6514
 2083-2583,Prabhat Dhoj Tulachan,Male,Kathmandu,1429
 2083-7761,Prabhat G.C.,Male,Pyuthan,2231
 2083-2489,Prabhat Godar,Male,Syangja,2028
 2083-7438,Prabhat Mareta,Male,Lamjung,2178
-"['2083-255', 'Prabhat Neupane', 'Male', 'Nawalparasi east', '4178']"
+2083-255,Prabhat Neupane,Male,Nawalparasi east,4178
 2083-9162,Prabhat Pathak,Male,Palpa,1312
 2083-2652,Prabhat Sagar Singh,Male,Siraha,1095
 2083-8254,Prabhat Shahi,Male,Kaski,2392
@@ -3887,7 +3887,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1463,Prabind Kumar Chaudhary,Male,Rautahat,1848
 2083-3982,Prachal Khadka,Male,Kathmandu,6474
 2083-6569,Prachi Jha,Female,Saptari,4617
-"['2083-737', 'Prachi Khanal', 'Female', 'Nawalparasi east', '4948']"
+2083-737,Prachi Khanal,Female,Nawalparasi east,4948
 2083-9984,Prachita Shrestha,Female,Banke,6870
 2083-4687,Pradeepti Shiwakoti,Female,Dolakha,3738
 2083-10601,Pradhyun Neupane,Male,Morang,4531
@@ -3961,7 +3961,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4261,Prajwal Silwal Bk,Male,Sunsari,5989
 2083-7698,Prajwal Singh Khatri,Male,Kaski,4134
 2083-4890,Prajwal Thakur.,Male,Saptari,3793
-"['2083-1263', 'Prajwol Basyal', 'Male', 'Nawalparasi west', '511']"
+2083-1263,Prajwol Basyal,Male,Nawalparasi west,511
 2083-1189,Prajwol G.C,Male,Kathmandu,4090
 2083-5522,Prajwol Khatri,Male,Baglung,39
 2083-9652,Prajwol Mangrati,Male,Ramechhap,1908
@@ -4011,7 +4011,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1354,Pramish Shrestha,Male,Nawalparasi east,829
 2083-3190,Pramod Neupane,Male,Rupandehi,1089
 2083-2348,Pramod Neupane,Male,Taplejung,356
-"['2083-1702', 'Pramod Paudel', 'Male', 'Nawalparasi west', '4559']"
+2083-1702,Pramod Paudel,Male,Nawalparasi west,4559
 2083-1466,Pramod Rasaili,Male,Baglung,457
 2083-9333,Pramod Ray,Male,Sarlahi,3589
 2083-2492,Pramod Subedi,Male,Dhankuta,380
@@ -4034,7 +4034,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-9236,Pranish Rai,Male,Udayapur,6599
 2083-11751,Pranish Ranabhat,Male,Nawalparasi east,369
 2083-5799,Pranish Sapkota,Male,Morang,6658
-"['2083-2377', 'Pranisha Kafle', 'Female', 'Nawalparasi east', '5530']"
+2083-2377,Pranisha Kafle,Female,Nawalparasi east,5530
 2083-7480,Pranita Baral,Female,Bhaktapur,5324
 2083-486,Pranita Poudel,Female,Kathmandu,4342
 2083-2936,Pranjal Adhikari,Male,Parbat,6466
@@ -4045,7 +4045,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1853,Pranshu Poudel,Male,Chitawan,115
 2083-5325,Praphul Chaudhary,Male,Saptari,3991
 2083-4697,Prapti Adhikari,Female,Kaski,4048
-"['2083-5424', 'Prapti Adhikari', 'Female', 'Nawalparasi east', '2066']"
+2083-5424,Prapti Adhikari,Female,Nawalparasi east,2066
 2083-11139,Prapti Bista,Female,Kathmandu,6455
 2083-5126,Prapti Dhanuk,Female,Saptari,5779
 2083-6226,Prapti Ghimire,Female,Makwanpur,5818
@@ -4126,7 +4126,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1361,Prashanta Shrestha,Male,Gorkha,1112
 2083-2493,Prashanta Shrestha,Male,Dhading,3722,Withheld
 2083-2862,Prashanta Thapa,Male,Sunsari,922
-"['2083-2416', 'Prashanta Timilsina', 'Male', 'Nawalparasi west', '5234']"
+2083-2416,Prashanta Timilsina,Male,Nawalparasi west,5234
 2083-6208,Prashanti Dhungel,Female,Jhapa,3771
 2083-8853,Prashiddha Paudel,Male,Banke,735
 2083-231,Prashik Raj Dahal,Male,Kathmandu,1361
@@ -4149,7 +4149,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-2925,Prasiddhi Gautam,Female,Kanchanpur,4723
 2083-5861,Prasiddhi Sharma,Female,Kaski,1163
 2083-10611,Prasiddika Thapa Magar,Female,Makwanpur,3079
-"['2083-8106', 'Prasidh Sharma', 'Male', 'Nawalparasi west', '3810']"
+2083-8106,Prasidh Sharma,Male,Nawalparasi west,3810
 2083-6053,Prasidha Acharya,Male,Rupandehi,1966
 2083-2090,Prasidhi Pandey,Female,Kathmandu,3686
 2083-9006,Prasik Gurung,Male,Kaski,373
@@ -4172,7 +4172,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-6454,Pratap Gurumaita,Male,Sunsari,6962
 2083-9036,Pratap Timilsina,Male,Kaski,6731
 2083-11641,Prateek Mandal,Male,Dhanusha,5941
-"['2083-782', 'Prateek Pandey', 'Male', 'Nawalparasi east', '3398']"
+2083-782,Prateek Pandey,Male,Nawalparasi east,3398
 2083-1351,Pratham Gurung,Male,Kaski,4938
 2083-5573,Pratham Karki,Male,Kathmandu,4685
 2083-271,Pratham Mallick,Male,Sarlahi,159
@@ -4202,7 +4202,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-6159,Pratik K.C.,Male,Dang,5045
 2083-9292,Pratik Karki,Male,Ramechhap,1366
 2083-9293,Pratik Karki,Male,Rautahat,2502
-"['2083-6416', 'Pratik Khadka', 'Male', 'Nawalparasi east', '2557']"
+2083-6416,Pratik Khadka,Male,Nawalparasi east,2557
 2083-1787,Pratik Khanal,Male,Panchthar,4719
 2083-3048,Pratik Khatri,Male,Kathmandu,6204
 2083-2089,Pratik Kumar Thakur,Male,Mahottari,288
@@ -4326,7 +4326,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1037,Prince Rauniyar,Male,Rautahat,3852
 2083-476,Prince Ray,Male,Mahottari,1728
 2083-5346,Prince Sah,Male,Rautahat,2994
-"['2083-12094', 'Prince Sapkota', 'Male', 'Nawalparasi east', '3662']"
+2083-12094,Prince Sapkota,Male,Nawalparasi east,3662
 2083-9300,Prince Sharma,Male,Mahottari,1934
 2083-1111,Prince Shrestha,Male,Arghakhanchi,1371
 2083-10686,Prince Shrestha,Male,Sindhupalchok,4624
@@ -4400,7 +4400,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-10280,Pushpa Bartaula,Female,Makwanpur,6805
 2083-1011,Pushpa Kamal Khadka,Male,Sunsari,5594
 2083-11185,Pushpa Thapa,Female,Kaski,4080
-"['2083-3885', 'Pushpak Bache Magar', 'Male', 'Nawalparasi east', '4033']"
+2083-3885,Pushpak Bache Magar,Male,Nawalparasi east,4033
 2083-12042,Pushpak Rana,Male,Rupandehi,6715
 2083-2092,Pushpam Yadav,Male,Dhanusha,1144
 2083-11908,Puskar Joshi,Male,Dadeldhura,943
@@ -4464,7 +4464,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-428,Rahul Kumar Yadav,Male,Sarlahi,6112
 2083-8208,Rahul Lamichhane,Male,Dhading,6689
 2083-421,Rahul Mahaseth,Male,Siraha,4805
-"['2083-1352', 'Rahul Pandey', 'Male', 'Nawalparasi east', '2189']"
+2083-1352,Rahul Pandey,Male,Nawalparasi east,2189
 2083-10037,Rahul Prasad Jaiswal,Male,Rautahat,5415
 2083-5253,Rahul Sah,Male,Bara,5037
 2083-4057,Rahul Sah,Male,Bara,4305
@@ -4648,7 +4648,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-3914,Rejan Dahal,Male,Jhapa,2793
 2083-453,Rejin Bam,Male,Baitadi,3343
 2083-484,Rejina Bhattarai,Female,Ilam,285
-"['2083-2626', 'Rejina Thapa Chhetri', 'Female', 'Nawalparasi west', '5186']"
+2083-2626,Rejina Thapa Chhetri,Female,Nawalparasi west,5186
 2083-3230,Rekha Ghimire,Female,Gulmi,5164
 2083-3054,Rekha Jaishi,Female,Kailali,4215
 2083-9096,Rekha Pokhrel,Female,Syangja,5203
@@ -4677,7 +4677,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-793,Reyansh Shah,Male,Dhanusha,4062
 2083-6346,Rezen Singh Dangol,Male,Kathmandu,5409,Withheld
 2083-2178,Rhea Maharjan,Female,Lalitpur,1444
-"['2083-1300', 'Rhitik Bhusal', 'Male', 'Nawalparasi east', '2264']"
+2083-1300,Rhitik Bhusal,Male,Nawalparasi east,2264
 2083-4580,Rhyme Thapa Magar,Male,Kathmandu,3561
 2083-688,Rhythm Adhikari,Male,Kathmandu,2471
 2083-11182,Rhythm Aryal,Male,Kathmandu,3198
@@ -4713,11 +4713,11 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-11159,Rijan Chand,Male,Kailali,2020
 2083-9261,Rijan Chaudhary,Male,Udayapur,5293
 2083-3016,Rijan Ghimire,Male,Morang,49
-"['2083-518', 'Rijan Gurung', 'Male', 'Nawalparasi west', '2749']"
+2083-518,Rijan Gurung,Male,Nawalparasi west,2749
 2083-4810,Rijan K.C.,Male,Makwanpur,2980
 2083-954,Rijan Karki,Male,Udayapur,1161
 2083-3360,Rijan Kharel,Male,Rautahat,2359
-"['2083-4957', 'Rijan Khatri', 'Male', 'Nawalparasi east', '3719']"
+2083-4957,Rijan Khatri,Male,Nawalparasi east,3719
 2083-4449,Rijan Mishra,Male,Morang,2037
 2083-5810,Rijan Nepal,Male,Sindhupalchok,2628
 2083-10740,Rijan Niraula,Male,Morang,3016
@@ -4802,7 +4802,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-6606,Ritiz Shrestha,Male,Sindhupalchok,485
 2083-1169,Ritu Bista,Female,Rukum west,4822
 2083-5611,Rituraj Pokharel,Male,Siraha,1870
-"['2083-884', 'Riva Saru', 'Female', 'Nawalparasi east', '2419']"
+2083-884,Riva Saru,Female,Nawalparasi east,2419
 2083-11508,Riwaj Karki,Male,Palpa,3931
 2083-1395,Riwaj Lamichhane,Male,Parbat,258
 2083-7659,Riwaj Nepal,Male,Sunsari,1700
@@ -4817,7 +4817,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4202,Riya Thakur,Female,Mahottari,4925
 2083-10362,Riya Yadav,Female,Siraha,2917
 2083-10753,Riyaj Adhikari,Male,Kathmandu,2612
-"['2083-1065', 'Riyaj Paudel', 'Male', 'Nawalparasi west', '3462']"
+2083-1065,Riyaj Paudel,Male,Nawalparasi west,3462
 2083-2353,Riyan Raj Shakya,Male,Kathmandu,4256
 2083-12084,Riyaz Shrestha,Male,Palpa,3894
 2083-3678,Riyush Sapkota,Male,Sunsari,63
@@ -5014,7 +5014,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-8310,Russell Jung Khadka,Male,Lalitpur,1850
 2083-2084,Ruth Magar,Female,Sunsari,7103
 2083-1469,S. N. Victory,Male,Dhanusha,48
-"['2083-629', 'Saamragyee Saar Saru', 'Female', 'Nawalparasi east', '2947']"
+2083-629,Saamragyee Saar Saru,Female,Nawalparasi east,2947
 2083-3668,Saayuri Nepal,Female,Kathmandu,4264
 2083-11900,Sabal Gaudel,Male,Parbat,4503
 2083-9055,Sabal Luitel,Male,Kathmandu,261
@@ -5089,9 +5089,9 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4109,Safal Chaudhary,Male,Siraha,2127
 2083-1969,Safal Chhetri,Male,Kaski,678
 2083-11858,Safal Gaudel,Male,Parbat,2714
-"['2083-5065', 'Safal Ghimire', 'Male', 'Nawalparasi west', '5304']"
+2083-5065,Safal Ghimire,Male,Nawalparasi west,5304
 2083-2481,Safal Kafle,Male,Morang,2899
-"['2083-9082', 'Safal Pandey', 'Male', 'Nawalparasi west', '4763']"
+2083-9082,Safal Pandey,Male,Nawalparasi west,4763
 2083-6343,Safal Paudel,Male,Parbat,6063
 2083-8932,Safal Paudyal,Male,Rupandehi,5499
 2083-10051,Safal Sapkota,Male,Kaski,5412
@@ -5151,7 +5151,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-2314,Sagun Prajapati,Male,Bhaktapur,3606
 2083-9115,Sagun Shrestha,Male,Gorkha,2376
 2083-11868,Sahaj Lohani,Male,Baitadi,4811
-"['2083-6699', 'Saheb Neupane', 'Male', 'Nawalparasi west', '4173']"
+2083-6699,Saheb Neupane,Male,Nawalparasi west,4173
 2083-4812,Sahid Dangol,Male,Nuwakot,3509
 2083-2016,Sahid Kattel,Male,Ilam,2748
 2083-2409,Sahil Ahmad,Male,Parsa,687
@@ -5159,7 +5159,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-625,Sahil Chandra Paudel,Male,Kathmandu,619
 2083-757,Sahil Kumar Kushwaha,Male,Parsa,4006
 2083-12055,Sahil Kumar Yadav,Male,Siraha,6850
-"['2083-6676', 'Sahil Neupane', 'Male', 'Nawalparasi west', '7005']"
+2083-6676,Sahil Neupane,Male,Nawalparasi west,7005
 2083-2549,Sahil Pradhan,Male,Lalitpur,5592
 2083-5536,Sahil Ray Yadav,Male,Sarlahi,4002
 2083-3555,Sahil Srivastava,Male,Kapilbastu,295
@@ -5195,13 +5195,13 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4626,Sajan Kumar Sah,Male,Sarlahi,1019
 2083-3141,Sajan Luitel,Male,Jhapa,3341
 2083-6761,Sajan Nepali,Male,Surkhet,250
-"['2083-936', 'Sajan Neupane', 'Male', 'Nawalparasi east', '1984']"
+2083-936,Sajan Neupane,Male,Nawalparasi east,1984
 2083-8600,Sajana Rana Magar,Female,Chitawan,6499
 2083-491,Sajesh Gautam,Male,Jhapa,3201
 2083-8648,Sajid Ansari,Male,Makwanpur,5191
 2083-3380,Sajina Acharya,Female,Dang,2368
 2083-6228,Sajja Shrestha,Female,Sindhupalchok,6716
-"['2083-1941', 'Sajjan Adhikari', 'Male', 'Nawalparasi west', '4626']"
+2083-1941,Sajjan Adhikari,Male,Nawalparasi west,4626
 2083-5867,Sajjan Bhattarai,Male,Jhapa,5313
 2083-2284,Sajjan Gajurel,Male,Sindhupalchok,1916
 2083-8852,Sajjan Gautam,Male,Baglung,367
@@ -5299,7 +5299,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-6943,Sambhav Humagain,Male,Kavrepalanchok,1840
 2083-2525,Sambhav Rawat,Male,Lalitpur,339
 2083-2705,Sambhu Kumar Mandal,Male,Dhanusha,2574
-"['2083-4806', 'Sambidh Paudel', 'Male', 'Nawalparasi east', '5763']"
+2083-4806,Sambidh Paudel,Male,Nawalparasi east,5763
 2083-12111,Sambidha Neupane,Female,Nuwakot,6562
 2083-3846,Sambidhan Adhikari,Male,Okhaldhunga,3774
 2083-9734,Sambidhan Shrestha,Male,Dhading,3792
@@ -5312,15 +5312,15 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-10171,Samden Gurung,Male,Baglung,5617
 2083-1999,Sameep Prasad Gorkhali,Male,Lalitpur,1210
 2083-7962,Sameer Bhatt,Male,Kanchanpur,7040
-"['2083-12197', 'Sameer Chaudhary Tharu', 'Male', 'Nawalparasi west', '3959']"
-"['2083-3716', 'Sameer Dhakal', 'Male', 'Nawalparasi west', '4825']"
+2083-12197,Sameer Chaudhary Tharu,Male,Nawalparasi west,3959
+2083-3716,Sameer Dhakal,Male,Nawalparasi west,4825
 2083-8754,Sameer Gautam,Male,Jhapa,2016
-"['2083-2580', 'Sameer Ghimire', 'Male', 'Nawalparasi west', '5510']"
+2083-2580,Sameer Ghimire,Male,Nawalparasi west,5510
 2083-3704,Sameer Pathak,Male,Baglung,1203
 2083-4452,Sameer Poudel,Male,Kaski,3463
 2083-1118,Sameer Rayeen,Male,Mahottari,5458
 2083-814,Samek Maharjan,Male,Kathmandu,557
-"['2083-2164', 'Sameul Ale', 'Male', 'Nawalparasi west', '4449']"
+2083-2164,Sameul Ale,Male,Nawalparasi west,4449
 2083-3904,Samhita Subedi,Female,Chitawan,2946
 2083-12224,Samik Thapa,Male,Lalitpur,4209
 2083-8707,Samiksha Adhikari,Female,Arghakhanchi,4581
@@ -5426,7 +5426,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-935,Sampurna Poudel,Male,Nuwakot,226
 2083-3592,Sampurna Sharma,Male,Kaski,87
 2083-11254,Samrachana Gm,Female,Dang,3920
-"['2083-749', 'Samrachana Pokharel', 'Female', 'Nawalparasi east', '1636']"
+2083-749,Samrachana Pokharel,Female,Nawalparasi east,1636
 2083-1012,Samragyi Lama Moktan,Female,Kathmandu,5245,Withheld
 2083-4390,Samragyi Lamichhane,Female,Lalitpur,70
 2083-7901,Samragyi Thapa,Female,Kathmandu,2309
@@ -5435,7 +5435,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-12126,Samrat Aryal,Male,Kathmandu,3664
 2083-4146,Samrat Dhakal,Male,Chitawan,1950
 2083-8025,Samrat Gautam,Male,Terhathum,5886
-"['2083-7138', 'Samrat Gurung', 'Male', 'Nawalparasi west', '6003']"
+2083-7138,Samrat Gurung,Male,Nawalparasi west,6003
 2083-10663,Samrat Gyawali,Male,Rupandehi,2780
 2083-1032,Samrat Karki,Male,Bhaktapur,1031
 2083-5421,Samrat Kc,Male,Gulmi,1110
@@ -5494,7 +5494,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-9331,Samyem Bhandari,Male,Kaski,6730
 2083-11989,Samyog Acharya,Male,Kathmandu,3109
 2083-3696,Samyog Dewan,Male,Morang,301
-"['2083-6117', 'Samyog Dhakal', 'Male', 'Nawalparasi west', '3563']"
+2083-6117,Samyog Dhakal,Male,Nawalparasi west,3563
 2083-5631,Samyog Ghimire,Male,Lalitpur,2860
 2083-11604,Samyog Kafle,Male,Syangja,7137
 2083-1981,Samyog Neupane,Male,Palpa,5358
@@ -5524,11 +5524,11 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-9688,Sandesh Basnet,Male,Solukhumbu,5565
 2083-7061,Sandesh Basnet,Male,Sindhuli,3342
 2083-9945,Sandesh Bhandari,Male,Gorkha,2523
-"['2083-766', 'Sandesh Bhusal', 'Male', 'Nawalparasi east', '1485']"
+2083-766,Sandesh Bhusal,Male,Nawalparasi east,1485
 2083-1521,Sandesh Bhusal,Male,Syangja,1538
 2083-6101,Sandesh Bista,Male,Jhapa,2219
 2083-3861,Sandesh Budhathoki,Male,Salyan,6662
-"['2083-4865', 'Sandesh Chapagain', 'Male', 'Nawalparasi west', '2472']"
+2083-4865,Sandesh Chapagain,Male,Nawalparasi west,2472
 2083-11618,Sandesh Chaudhary,Male,Saptari,4152
 2083-2825,Sandesh Dahal,Male,Makwanpur,1650
 2083-2287,Sandesh Dhungel,Male,Kathmandu,4043
@@ -5536,7 +5536,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-2873,Sandesh Gaire,Male,Palpa,5038
 2083-1064,Sandesh Gharti,Male,Tanahun,6928
 2083-3178,Sandesh Giri,Male,Jajarkot,5077
-"['2083-12321', 'Sandesh Giri', 'Male', 'Nawalparasi west', '3222']"
+2083-12321,Sandesh Giri,Male,Nawalparasi west,3222
 2083-2682,Sandesh Karki,Male,Morang,6021
 2083-822,Sandesh Khadka,Male,Sunsari,5864
 2083-2776,Sandesh Khanal,Male,Gulmi,4284
@@ -5583,7 +5583,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4819,Sandip Kumar Sahani,Male,Bara,6608
 2083-1602,Sandip Kumar Yadav,Male,Dang,2478
 2083-6122,Sandip Malla,Male,Kathmandu,6843
-"['2083-8293', 'Sandip Parajuli', 'Male', 'Nawalparasi east', '3331']"
+2083-8293,Sandip Parajuli,Male,Nawalparasi east,3331
 2083-777,Sandip Poudel,Male,Chitawan,2096
 2083-8320,Sandip Prasad Gauro,Male,Parsa,5129
 2083-6937,Sandip Rasaili,Male,Salyan,6655
@@ -5609,7 +5609,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-7423,Sangita Yadav,Female,Rautahat,3043
 2083-4203,Sangkalpa Gaire,Male,Palpa,588
 2083-9879,Sangya Aryal,Female,Kathmandu,6009
-"['2083-974', 'Sangya Devkota', 'Female', 'Nawalparasi east', '2942']"
+2083-974,Sangya Devkota,Female,Nawalparasi east,2942
 2083-5435,Sangya Rajbanshi,Female,Morang,1618
 2083-1849,Sania Singh,Female,Parsa,828
 2083-9802,Sanidhya Verma,Male,Mahottari,6853
@@ -5633,7 +5633,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-10363,Sanjeev Shrestha,Male,Jhapa,6701
 2083-8944,Sanjeev Sunar,Male,Dolakha,6354
 2083-2908,Sanjeev Thapa,Male,Pyuthan,4138
-"['2083-8868', 'Sanjibani Mudbhari', 'Female', 'Nawalparasi west', '3000']"
+2083-8868,Sanjibani Mudbhari,Female,Nawalparasi west,3000
 2083-4578,Sanjila Thapa,Female,Dang,5507
 2083-298,Sanjina Maharjan,Female,Kathmandu,3400
 2083-9959,Sanjit Chaudhary,Male,Saptari,3582
@@ -5663,7 +5663,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4243,Sankalpa Upreti,Male,Chitawan,466
 2083-10262,Sankalpa Waiba,Male,Sarlahi,6334
 2083-10046,Sanket Bhattarai,Male,Palpa,4029
-"['2083-10983', 'Sansar Adhikari', 'Male', 'Nawalparasi east', '6168']"
+2083-10983,Sansar Adhikari,Male,Nawalparasi east,6168
 2083-12043,Sanshray Sharma,Male,Kathmandu,4929
 2083-12333,Sanskar Adhikari,Male,Morang,6534
 2083-6951,Sanskar Bhattarai,Male,Kathmandu,4099
@@ -5705,7 +5705,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-10681,Sapnil Karki,Male,Kaski,1427
 2083-7628,Sarad Dahal,Male,Okhaldhunga,3034
 2083-3144,Sarad Gurung,Male,Kaski,2569
-"['2083-5584', 'Sarada Lamsal', 'Female', 'Nawalparasi east', '3834']"
+2083-5584,Sarada Lamsal,Female,Nawalparasi east,3834
 2083-3527,Saral Bikram Shah,Male,Dailekh,3580
 2083-663,Saral Chhetri,Male,Lalitpur,5328
 2083-8238,Sarams Acharya,Male,Kaski,1789
@@ -5731,9 +5731,9 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-2870,Sarman Maharjan,Male,Kathmandu,1460
 2083-4088,Saroj Bamma,Male,Bajhang,6166
 2083-11024,Saroj Bhandari,Male,Sindhupalchok,7049
-"['2083-7803', 'Saroj Bhusal', 'Male', 'Nawalparasi east', '3334']"
+2083-7803,Saroj Bhusal,Male,Nawalparasi east,3334
 2083-7834,Saroj Gajurel,Male,Nuwakot,3897
-"['2083-3897', 'Saroj Kanwar', 'Male', 'Nawalparasi west', '6692']"
+2083-3897,Saroj Kanwar,Male,Nawalparasi west,6692
 2083-12519,Saroj Khanal,Male,Gorkha,3567
 2083-2106,Saroj Khanal,Male,Arghakhanchi,919
 2083-39,Saroj Niraula,Male,Sankhuwasabha,5065
@@ -5796,7 +5796,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-95,Saugat Dhakal,Male,Sindhuli,1250
 2083-11707,Saugat Dulal,Male,Bhaktapur,4079
 2083-5041,Saugat Gaihre,Male,Kathmandu,2508
-"['2083-307', 'Saugat Gaire', 'Male', 'Nawalparasi east', '4687']"
+2083-307,Saugat Gaire,Male,Nawalparasi east,4687
 2083-5753,Saugat Gautam,Male,Morang,404
 2083-9324,Saugat Ghimire,Male,Gorkha,5359
 2083-10810,Saugat Humagain,Male,Kavrepalanchok,4827
@@ -5891,7 +5891,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1754,Shaksham Koirala,Male,Sunsari,231
 2083-1895,Shakshat Gyawali,Male,Gulmi,255
 2083-1200,Shakshyam Ghimire,Male,Dolakha,3411
-"['2083-1078', 'Shaleen Chandra Lamsal', 'Male', 'Nawalparasi west', '332']"
+2083-1078,Shaleen Chandra Lamsal,Male,Nawalparasi west,332
 2083-2624,Shalin Koirala,Male,Sunsari,157
 2083-7985,Shalin Shrestha,Male,Bhaktapur,3747
 2083-7832,Shalini Kumari Chaurasiya,Female,Saptari,6287
@@ -5901,7 +5901,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-562,Shambhu Tamang,Male,Dolakha,5838
 2083-7486,Shamikshya Khanal,Female,Rupandehi,6282
 2083-6926,Shamina Dhungana,Female,Kathmandu,6745
-"['2083-9288', 'Shankar Khanal', 'Male', 'Nawalparasi east', '2277']"
+2083-9288,Shankar Khanal,Male,Nawalparasi east,2277
 2083-5570,Shankar Kushwaha,Male,Siraha,7015
 2083-3176,Shankar Wagle,Male,Tanahun,3552
 2083-8250,Shantanu Dhakal,Male,Morang,5662
@@ -5973,7 +5973,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-7564,Shisir Thapa,Male,Dhading,3021
 2083-334,Shital Chapagain,Male,Parbat,4398
 2083-8900,Shital Kumar Nepal,Male,Dhading,5704
-"['2083-2210', 'Shital Poudel', 'Female', 'Nawalparasi east', '1580']"
+2083-2210,Shital Poudel,Female,Nawalparasi east,1580
 2083-4273,Shital Rajbhandari,Female,Kavrepalanchok,6630
 2083-8249,Shital Subedi,Male,Kaski,5184
 2083-12202,Shittal Aryal,Male,Chitawan,1080
@@ -6016,7 +6016,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-12123,Shiwani Jayaswal,Female,Dhanusha,5699
 2083-7811,Shiwani Magar,Female,Dhading,6766
 2083-1120,Shiwarna Kushwaha,Male,Rautahat,4688
-"['2083-5428', 'Shlesha Adhikari', 'Female', 'Nawalparasi west', '1776']"
+2083-5428,Shlesha Adhikari,Female,Nawalparasi west,1776
 2083-10941,Shlok Khanal,Male,Morang,3645
 2083-4215,Shlok Neupane,Male,Kathmandu,2989
 2083-4871,Shlok Tripathi,Male,Rupandehi,2588
@@ -6115,7 +6115,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-3216,Shubarna Pokharel,Male,Kailali,7158
 2083-2446,Shubas Singh Bohara,Male,Darchula,4532
 2083-3284,Shubh Narayan Sah,Male,Mahottari,5343
-"['2083-8664', 'Shubha Bhandari', 'Male', 'Nawalparasi east', '4041']"
+2083-8664,Shubha Bhandari,Male,Nawalparasi east,4041
 2083-4306,Shubham Adhikari,Male,Kaski,737
 2083-5197,Shubham Adhikari,Male,Mahottari,1147
 2083-5455,Shubham Bhusal,Male,Rupandehi,2303
@@ -6175,8 +6175,8 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-11395,Siddhant Dahal,Male,Makwanpur,7030
 2083-12155,Siddhant Kumar Mandal,Male,Dhanusha,6876
 2083-1174,Siddhant Kumar Yadav,Male,Saptari,5043
-"['2083-1285', 'Siddhant Lamsal', 'Male', 'Nawalparasi east', '3962']"
-"['2083-2654', 'Siddhant Pokhrel', 'Male', 'Nawalparasi west', '3932']"
+2083-1285,Siddhant Lamsal,Male,Nawalparasi east,3962
+2083-2654,Siddhant Pokhrel,Male,Nawalparasi west,3932
 2083-1340,Siddhant Sah,Male,Bara,3964
 2083-8140,Siddhant Subedi,Male,Sarlahi,3911
 2083-9981,Siddhanta Acharya,Male,Gulmi,3945
@@ -6230,7 +6230,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-10121,Simran Karki,Female,Morang,4268
 2083-5142,Simran Khanal,Female,Bardiya,976
 2083-2576,Simran Poudel,Female,Jhapa,3853
-"['2083-6197', 'Simran Subedi', 'Female', 'Nawalparasi west', '1679']"
+2083-6197,Simran Subedi,Female,Nawalparasi west,1679
 2083-7562,Simran Upadhyay,Female,Syangja,3591
 2083-5186,Simrika Dhakal,Female,Morang,1671
 2083-4350,Simrika Maharjan,Female,Lalitpur,4999
@@ -6245,7 +6245,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1749,Sirasan Kunwar,Male,Gulmi,6413
 2083-2545,Sirishma Tripathi,Female,Kavrepalanchok,4185
 2083-3794,Sirjan Chaudhary,Male,Dang,6744
-"['2083-3827', 'Sirjan Niure', 'Male', 'Nawalparasi east', '5402']"
+2083-3827,Sirjan Niure,Male,Nawalparasi east,5402
 2083-9564,Sirjana Joshi,Female,Kailali,5971
 2083-10843,Sirjit Bhandari,Male,Kaski,4957
 2083-2181,Sisham Khatri,Male,Baglung,1898
@@ -6423,7 +6423,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-841,Subham Bhatt,Male,Kanchanpur,5414
 2083-3140,Subham Bhatt,Male,Kanchanpur,412
 2083-2947,Subham Dulal,Male,Jhapa,4166
-"['2083-3006', 'Subham Gyawali', 'Male', 'Nawalparasi west', '4420']"
+2083-3006,Subham Gyawali,Male,Nawalparasi west,4420
 2083-9078,Subham Katuwal,Male,Morang,2640
 2083-189,Subham Mandal,Male,Dhanusha,99
 2083-10224,Subham Nepal,Male,Kathmandu,3233
@@ -6435,7 +6435,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-4788,Subham Silwal,Male,Lalitpur,7149
 2083-254,Subhangad Ghimire,Male,Morang,1209
 2083-3896,Subheksha Paudel,Female,Bardiya,3822
-"['2083-8006', 'Subhekshya Ray Tharu', 'Female', 'Nawalparasi west', '4844']"
+2083-8006,Subhekshya Ray Tharu,Female,Nawalparasi west,4844
 2083-6769,Subhiksha Niroula,Male,Lalitpur,3908
 2083-4189,Subhrant Kumar Mandal,Male,Dhanusha,6656
 2083-5754,Subid Regmi,Male,Parbat,966
@@ -6507,7 +6507,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-6091,Sudin Pokharel,Male,Sunsari,6230
 2083-979,Sudin Sigdel,Male,Jhapa,1845
 2083-11266,Sudip Adhikari,Male,Kaski,4786
-"['2083-10054', 'Sudip Bhusal', 'Male', 'Nawalparasi west', '6192']"
+2083-10054,Sudip Bhusal,Male,Nawalparasi west,6192
 2083-5111,Sudip Bohara,Male,Kanchanpur,3998
 2083-10371,Sudip Bohora,Male,Baglung,6243
 2083-3283,Sudip Chaudhary,Male,Bardiya,5728
@@ -6565,7 +6565,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-2192,Sujal Shrestha,Male,Nuwakot,851
 2083-6894,Sujal Shrestha,Male,Gorkha,3266
 2083-1938,Sujal Silwal,Male,Kaski,1600
-"['2083-8821', 'Sujal Thapa Chhetri', 'Male', 'Nawalparasi west', '5288']"
+2083-8821,Sujal Thapa Chhetri,Male,Nawalparasi west,5288
 2083-5222,Sujan Adhikari,Male,Chitawan,608
 2083-452,Sujan Bhandari,Male,Gulmi,712
 2083-11121,Sujan Budha Magar,Male,Surkhet,3085
@@ -6595,7 +6595,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-10395,Sujit Sah Haluwai,Male,Siraha,1193
 2083-9809,Sujit Subedi,Male,Chitawan,3745
 2083-7993,Sujjal Bhusal,Male,Arghakhanchi,2990
-"['2083-1497', 'Sujjal Shrestha', 'Male', 'Nawalparasi west', '3028']"
+2083-1497,Sujjal Shrestha,Male,Nawalparasi west,3028
 2083-11859,Sukeerti Ghimire,Female,Sindhuli,6873
 2083-6568,Sukrit Bhattarai,Male,Palpa,2668
 2083-4533,Sulakshan Gajurel,Male,Chitawan,7087
@@ -6611,7 +6611,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-2050,Sulav Poudel,Male,Kathmandu,498
 2083-2595,Sumal Manandhar,Male,Kathmandu,5425
 2083-6027,Suman Baduwal,Male,Surkhet,3725
-"['2083-7', 'Suman Basyal', 'Male', 'Nawalparasi west', '3452']"
+2083-7,Suman Basyal,Male,Nawalparasi west,3452
 2083-8012,Suman Bhatta,Male,Kailali,515
 2083-1311,Suman Bhatta,Male,Kailali,795
 2083-5748,Suman Bhatta,Male,Nuwakot,2078
@@ -6783,7 +6783,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-792,Sushant Kumar Sah,Male,Dhanusha,1749
 2083-9047,Sushant Kunwar,Male,Rupandehi,4923
 2083-7183,Sushant Nepali,Male,Bardiya,2288
-"['2083-2826', 'Sushant Pandey', 'Male', 'Nawalparasi west', '5644']"
+2083-2826,Sushant Pandey,Male,Nawalparasi west,5644
 2083-1710,Sushant Parajuli,Male,Kathmandu,431
 2083-6280,Sushant Paudel,Male,Surkhet,3846
 2083-2059,Sushant Paudel,Male,Parbat,4534
@@ -6807,7 +6807,7 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1398,Sushil Bhattarai,Male,Kaski,766
 2083-4529,Sushil Bohara,Male,Kathmandu,2402
 2083-8518,Sushil Chapagain,Male,Kathmandu,5226
-"['2083-3870', 'Sushil Chaudhary Tharu', 'Male', 'Nawalparasi west', '5560']"
+2083-3870,Sushil Chaudhary Tharu,Male,Nawalparasi west,5560
 2083-5060,Sushil Darji,Male,Kaski,1113
 2083-7870,Sushil Kafle,Male,Siraha,5407
 2083-5454,Sushil Kumal,Male,Lamjung,6711
@@ -7104,6 +7104,81 @@ FormNo,Name,Gender,District,Rank,Remarks
 2083-1892,Vivyan Shakya,Male,Kathmandu,963
 2083-9248,Waish Aftab,Male,Parsa,3226
 2083-2134,Xiyana Acharya,Female,Kaski,2813
+2083-219,Yagya Raj Bhatta,Male,Kathmandu,469
+2083-5648,Yajas Bajimaya Joshi,Male,Lalitpur,5486
+2083-3172,Yam Kumar Giri,Male,Sunsari,1017
+2083-4785,Yaman Dahal,Male,Kathmandu,6405
+2083-8850,Yaman Gurung,Male,Chitawan,3800
+2083-4234,Yashaswee Gyawali,Female,Rupandehi,2799
+2083-1494,Yatharth Joshi,Male,Kanchanpur,4190
+2083-2750,Yathartha Pratap Singh,Male,Bara,1536
+2083-424,Yathartha Shah,Male,Rautahat,96
+2083-12335,Yeron Rai,Male,Bhojpur,5249
+2083-1159,Yoel Gurung,Male,Kathmandu,2893
+2083-4787,Yogeena Rijal,Female,Sunsari,2273
+2083-6444,Yogendra Joshi,Male,Kanchanpur,932
+2083-4071,Yogendra Kadal,Male,Dadeldhura,2090
+2083-3604,Yogendra Kumar Mahato,Male,Siraha,3104
+2083-3815,Yogesh Baral,Male,Jhapa,5821
+2083-8044,Yogesh Basnet,Male,Kaski,1793
+2083-5318,Yogesh Bista,Male,Baitadi,5758
+2083-2882,Yogesh Bohara,Male,Kailali,679
+2083-4736,Yogesh Budhathoki,Male,Banke,2747
+2083-10722,Yogesh Darlami Magar,Male,Palpa,2211
+2083-2619,Yogesh Kumar Shah,Male,Jhapa,6409
+2083-8940,Yogesh Kumar Singh,Male,Siraha,564
+2083-3578,Yogesh Raj Joshi,Male,Bajura,1020
+2083-6927,Yogesh Regmi,Male,Nawalparasi east,1222
+2083-7257,Yogesh Sunar,Male,Salyan,6436
+2083-3727,Yograj Sharma,Male,Baglung,1558
+2083-5137,Yojana Adhikari,Female,Nuwakot,6165
+2083-2135,Yojana Kalathoki,Female,Dang,631
+2083-7276,Youbaraj Karki,Male,Myagdi,7156
+2083-6762,Younchho Hang Yonghang,Male,Sunsari,3865
+2083-988,Youpesh Thapa,Male,Syangja,1590
+2083-8243,Yubaraj Bhandari,Male,Humla,5260
+2083-2209,Yubaraj Bimali,Male,Jhapa,2057
+2083-964,Yubaraj Kharel,Male,Jhapa,6292
+2083-8318,Yubesh Rumdali Rai,Male,Lalitpur,5434
+2083-2674,Yubin Dhami,Male,Bajhang,1345
+2083-2460,Yubin Rai,Male,Sunsari,1922
+2083-6238,Yubison Rokka,Male,Sunsari,989
+2083-8889,Yubraj Baharkher,Male,Sunsari,6749
+2083-8610,Yubraj Basnet,Male,Jhapa,3173
+2083-2773,Yubraj Bhandari,Male,Rupandehi,3617
+2083-521,Yubraj Bhusal,Male,Arghakhanchi,957
+2083-6622,Yubraj Karki,Male,Sunsari,2492
+2083-1296,Yubraj Kumar Chaudhary,Male,Mahottari,5075
+2083-603,Yubraj Kumar Sah,Male,Sarlahi,2596
+2083-6055,Yubraj Yadav,Male,Mahottari,6184
+2083-4216,Yubraj Yadav,Male,Mahottari,5815
+2083-8067,Yug Basnet,Male,Kaski,1731
+2083-11606,Yug Bhakta Mulmi,Male,Lalitpur,6522
+2083-430,Yug Pradhan,Male,Makwanpur,2809
+2083-4962,Yugal Rijal,Male,Morang,2159
+2083-5544,Yugal Wasti,Male,Morang,1525
+2083-4512,Yugank Sah,Male,Sunsari,4596
+2083-772,Yujash Pradhan,Male,Jhapa,1491
+2083-8739,Yuki Karna,Female,Mahottari,2911
+2083-5664,Yukphung Tabebung Limbu,Male,Sunsari,5296
+2083-1706,Yunchhu Hang Limbu,Male,Sunsari,4414
+2083-835,Yunil Sthapit,Male,Kathmandu,770
+2083-27,Yunique Adhikari,Male,Rupandehi,153
+2083-4433,Yunisa Chaudhary,Female,Saptari,6350
+2083-659,Yunish Ale,Male,Lalitpur,2272
+2083-12435,Yunish Shrestha,Male,Ramechhap,6770
+2083-1309,Yunisha Adhikari,Female,Jhapa,1521
+2083-4131,Yunisha Gautam,Female,Makwanpur,6605
+2083-6637,Yunisha Ghimire,Female,Lamjung,5973
+2083-2241,Yushan Acharya,Male,Sarlahi,4771
+2083-3660,Yuvraj Kumar Sah,Male,Mahottari,3833
+2083-1018,Yuvraj Kushwaha,Male,Bara,491
+2083-7409,Yuvraj Thakur,Male,Siraha,3696
+2083-5740,Yuzen Yonjan Tamang,Male,Kathmandu,5910
+2083-2107,Zenith Fullel,Male,Arghakhanchi,249
+2083-1407,Zenith Timilsina,Male,Kaski,3752
+2083-5638,Zoya Maharjan,Female,Lalitpur,5718
+charya,Female,Kaski,2813
 2083-219,Yagya Raj Bhatta,Male,Kathmandu,469
 2083-5648,Yajas Bajimaya Joshi,Male,Lalitpur,5486
 2083-3172,Yam Kumar Giri,Male,Sunsari,1017
